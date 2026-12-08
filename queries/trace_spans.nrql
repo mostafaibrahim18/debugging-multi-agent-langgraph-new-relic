@@ -1,0 +1,1 @@
+SELECT name, guid, id, parentId, parent.id, traceId, trace.id, subcomponent FROM Span WHERE traceId = 'REPLACE_TRACE_ID' OR trace.id = 'REPLACE_TRACE_ID' SINCE 1 day ago LIMIT MAX

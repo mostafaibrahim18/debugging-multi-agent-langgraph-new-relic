@@ -1,0 +1,1 @@
+SELECT sum(totalTokens) FROM TutorialLlmUsage WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' FACET agentName SINCE 1 day ago LIMIT MAX

@@ -1,0 +1,1 @@
+SELECT count(*) FROM TutorialRetrieval WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' AND documentCount = 0 FACET answerable, injected, retrievalClass SINCE 1 day ago LIMIT MAX

@@ -1,0 +1,251 @@
+{
+  "appName": "TechQA Integrated Main - Real GPT-5.4 Mini Smoke",
+  "runId": "real-smoke-9a58d445-67f9-4329-9f2d-e821ba68f7a0",
+  "requestId": "req-21",
+  "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+  "modelRequested": "gpt-5.4-mini-2026-03-17",
+  "modelsReported": [
+    "gpt-5.4-mini-2026-03-17"
+  ],
+  "completionAttempts": 7,
+  "completedProviderCalls": 7,
+  "inputTokens": 3160,
+  "outputTokens": 293,
+  "cachedInputTokens": 0,
+  "estimatedCostUsd": "0.00368850",
+  "knownUsageCostSubtotalUsd": "0.00368850",
+  "usageComplete": true,
+  "budgetLimitUsd": "0.25",
+  "reservedMaximumEstimateUsd": "0.231168",
+  "pricing": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "input_per_million": 0.75,
+    "cached_input_per_million": 0.075,
+    "output_per_million": 4.5,
+    "currency": "USD",
+    "serviceTier": "default",
+    "verifiedDate": "2026-12-08",
+    "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "basis": "Standard text tokens; excludes taxes and New Relic fees. No hosted tools."
+  },
+  "perAgent": {
+    "supervisor": {
+      "completions": 3,
+      "inputTokens": 1904,
+      "outputTokens": 39,
+      "cachedInputTokens": 0,
+      "totalTokens": 1943,
+      "estimatedCostUsd": "0.0016035"
+    },
+    "researcher": {
+      "completions": 1,
+      "inputTokens": 184,
+      "outputTokens": 37,
+      "cachedInputTokens": 0,
+      "totalTokens": 221,
+      "estimatedCostUsd": "0.0003045"
+    },
+    "tool_worker": {
+      "completions": 2,
+      "inputTokens": 435,
+      "outputTokens": 79,
+      "cachedInputTokens": 0,
+      "totalTokens": 514,
+      "estimatedCostUsd": "0.00068175"
+    },
+    "writer": {
+      "completions": 1,
+      "inputTokens": 637,
+      "outputTokens": 138,
+      "cachedInputTokens": 0,
+      "totalTokens": 775,
+      "estimatedCostUsd": "0.00109875"
+    }
+  },
+  "eventCounts": {
+    "LlmChatCompletionSummary": 7,
+    "LlmChatCompletionMessage": 18,
+    "TutorialLlmUsage": 7,
+    "TutorialActivity": 17,
+    "TutorialDelegation": 3,
+    "TutorialRetrieval": 1,
+    "TutorialToolCall": 3,
+    "LlmAgent": 4,
+    "LlmTool": 5,
+    "TutorialWorkerDecision": 2,
+    "TutorialGrounding": 1,
+    "LlmFeedbackMessage": 1,
+    "TutorialRequest": 1
+  },
+  "spanCount": 41,
+  "checks": {
+    "oneSuccessfulRequest": true,
+    "fourNativeAgents": true,
+    "fixedWorkerTwoCalls": true,
+    "sevenProviderCompletions": true,
+    "providerUsageReconciled": true,
+    "requestAndRunLabels": true,
+    "nativeTraceCorrelation": true,
+    "perAgentTokensReconciled": true,
+    "completionAncestry": true,
+    "supervisorWorkerHierarchy": true,
+    "nativeToolOwnership": true,
+    "budgetReservationWithinLimit": true,
+    "providerUsageKnown": true,
+    "originalFilesUnchanged": true
+  },
+  "relationships": [
+    {
+      "name": "supervisor",
+      "spanId": "e332dda138a7badc",
+      "componentAncestors": []
+    },
+    {
+      "name": "researcher",
+      "spanId": "24ed5b8f9057967b",
+      "componentAncestors": [
+        {
+          "type": "APM-AI_TOOL",
+          "name": "researcher"
+        },
+        {
+          "type": "APM-AI_AGENT",
+          "name": "supervisor"
+        }
+      ]
+    },
+    {
+      "name": "tool_worker",
+      "spanId": "10bd9890e050b905",
+      "componentAncestors": [
+        {
+          "type": "APM-AI_TOOL",
+          "name": "tool_worker"
+        },
+        {
+          "type": "APM-AI_AGENT",
+          "name": "supervisor"
+        }
+      ]
+    },
+    {
+      "name": "writer",
+      "spanId": "cb6299e80d802718",
+      "componentAncestors": [
+        {
+          "type": "APM-AI_TOOL",
+          "name": "writer"
+        },
+        {
+          "type": "APM-AI_AGENT",
+          "name": "supervisor"
+        }
+      ]
+    }
+  ],
+  "executionErrorClass": null,
+  "applicationError": null,
+  "accountQueryableIngestionVerified": false,
+  "agentsServiceMapVerified": false,
+  "collector": {
+    "startedUtc": "2026-12-08T14:52:09.845702+00:00",
+    "finishedUtc": "2026-12-08T14:52:31.947686+00:00",
+    "registration": {
+      "active": true,
+      "appName": "TechQA Integrated Main - Real GPT-5.4 Mini Smoke",
+      "entityGuid": "ODgyNjYwNXxBUE18QVBQTElDQVRJT058NTY2MDczNTU3",
+      "accountId": "8826605"
+    },
+    "collectorRequests": [
+      {
+        "method": "preconnect",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "connect",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "agent_settings",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "update_loaded_modules",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "analytic_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "custom_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "span_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "transaction_sample_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "metric_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "get_agent_commands",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "shutdown",
+        "host": "collector.newrelic.com",
+        "status": 200
+      }
+    ],
+    "submittedBatches": [
+      {
+        "method": "send_custom_events",
+        "count": 70,
+        "acknowledged": true,
+        "eventCounts": {
+          "LlmChatCompletionSummary": 7,
+          "LlmChatCompletionMessage": 18,
+          "TutorialLlmUsage": 7,
+          "TutorialActivity": 17,
+          "TutorialDelegation": 3,
+          "TutorialRetrieval": 1,
+          "TutorialToolCall": 3,
+          "LlmAgent": 4,
+          "LlmTool": 5,
+          "TutorialWorkerDecision": 2,
+          "TutorialGrounding": 1,
+          "LlmFeedbackMessage": 1,
+          "TutorialRequest": 1
+        }
+      },
+      {
+        "method": "send_span_events",
+        "count": 41,
+        "acknowledged": true,
+        "traceIds": [
+          "ae2aba1f6ae71ae7343844437e45ba50"
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "accountQueryVerified": false,
+    "agentsServiceMapVerified": false,
+    "rawLogsSuppressed": true
+  }
+}

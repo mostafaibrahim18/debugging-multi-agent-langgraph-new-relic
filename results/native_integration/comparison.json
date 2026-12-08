@@ -1,0 +1,310 @@
+{
+  "measurement": "SIMULATION: character-based token estimates; no API spend",
+  "pricing": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "endpoint": "https://api.openai.com/v1",
+    "currency": "USD",
+    "input_per_million": 0.75,
+    "cached_input_per_million": 0.075,
+    "output_per_million": 4.5,
+    "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "verified_date": "2026-12-07",
+    "basis": "Standard text token rates; excludes taxes and provider-specific charges. Recheck rates before live execution."
+  },
+  "faulty": {
+    "requests": 30,
+    "inputTokens": 58129,
+    "outputTokens": 9256,
+    "cachedInputTokens": 0,
+    "totalTokens": 67385,
+    "toolCalls": 80,
+    "mockToolCalls": 50,
+    "tokensPerAgent": {
+      "supervisor": 29695,
+      "researcher": 7038,
+      "tool_worker": 9933,
+      "writer": 20719
+    },
+    "latencyMeanMs": 37.60901333337946,
+    "latencyP95Ms": 68.49999999985812,
+    "recursionFailures": 5,
+    "emptyRetrievals": 7,
+    "groundingFailures": 7,
+    "errors": 0,
+    "estimatedCostUsd": null,
+    "simulatedCostIllustrationUsd": 0.08524875
+  },
+  "fixed": {
+    "requests": 30,
+    "inputTokens": 56563,
+    "outputTokens": 8659,
+    "cachedInputTokens": 0,
+    "totalTokens": 65222,
+    "toolCalls": 40,
+    "mockToolCalls": 10,
+    "tokensPerAgent": {
+      "supervisor": 32686,
+      "researcher": 7038,
+      "tool_worker": 1900,
+      "writer": 23598
+    },
+    "latencyMeanMs": 32.86257666668462,
+    "latencyP95Ms": 48.434000000270316,
+    "recursionFailures": 0,
+    "emptyRetrievals": 2,
+    "groundingFailures": 0,
+    "errors": 0,
+    "estimatedCostUsd": null,
+    "simulatedCostIllustrationUsd": 0.08138775
+  },
+  "tokenReduction": 2163,
+  "alert": {
+    "threshold": 3813,
+    "derivation": "ceil(1.2 * maximum normal-request tokens)",
+    "baselineRunId": "3ab8f1f1-2d9b-429d-a55c-177cb7bf6896",
+    "status": "SIMULATION_ONLY_DO_NOT_DEPLOY",
+    "testedInNewRelic": false
+  },
+  "pairedRequests": [
+    {
+      "requestId": "req-01",
+      "scenario": "normal",
+      "faultyTokens": 1818,
+      "fixedTokens": 1818,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-02",
+      "scenario": "normal",
+      "faultyTokens": 1940,
+      "fixedTokens": 1940,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-03",
+      "scenario": "normal",
+      "faultyTokens": 2202,
+      "fixedTokens": 2202,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-04",
+      "scenario": "normal",
+      "faultyTokens": 1021,
+      "fixedTokens": 1021,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-05",
+      "scenario": "normal",
+      "faultyTokens": 2109,
+      "fixedTokens": 2109,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-06",
+      "scenario": "normal",
+      "faultyTokens": 3177,
+      "fixedTokens": 3177,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-07",
+      "scenario": "normal",
+      "faultyTokens": 2066,
+      "fixedTokens": 2066,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-08",
+      "scenario": "normal",
+      "faultyTokens": 1630,
+      "fixedTokens": 1630,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-09",
+      "scenario": "normal",
+      "faultyTokens": 2585,
+      "fixedTokens": 2585,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-10",
+      "scenario": "normal",
+      "faultyTokens": 2289,
+      "fixedTokens": 2289,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-11",
+      "scenario": "normal",
+      "faultyTokens": 2026,
+      "fixedTokens": 2026,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-12",
+      "scenario": "normal",
+      "faultyTokens": 1305,
+      "fixedTokens": 1305,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-13",
+      "scenario": "normal",
+      "faultyTokens": 2392,
+      "fixedTokens": 2392,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-14",
+      "scenario": "normal",
+      "faultyTokens": 1609,
+      "fixedTokens": 1609,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-15",
+      "scenario": "normal",
+      "faultyTokens": 2032,
+      "fixedTokens": 2032,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-16",
+      "scenario": "normal",
+      "faultyTokens": 2132,
+      "fixedTokens": 2132,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-17",
+      "scenario": "normal",
+      "faultyTokens": 2048,
+      "fixedTokens": 2048,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-18",
+      "scenario": "normal",
+      "faultyTokens": 1890,
+      "fixedTokens": 1890,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-19",
+      "scenario": "normal",
+      "faultyTokens": 1126,
+      "fixedTokens": 862,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-20",
+      "scenario": "normal",
+      "faultyTokens": 981,
+      "fixedTokens": 746,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-21",
+      "scenario": "looping_tool_worker",
+      "faultyTokens": 5061,
+      "fixedTokens": 3085,
+      "faultyToolCalls": 10,
+      "fixedToolCalls": 2
+    },
+    {
+      "requestId": "req-22",
+      "scenario": "looping_tool_worker",
+      "faultyTokens": 4809,
+      "fixedTokens": 3252,
+      "faultyToolCalls": 10,
+      "fixedToolCalls": 2
+    },
+    {
+      "requestId": "req-23",
+      "scenario": "looping_tool_worker",
+      "faultyTokens": 5285,
+      "fixedTokens": 3640,
+      "faultyToolCalls": 10,
+      "fixedToolCalls": 2
+    },
+    {
+      "requestId": "req-24",
+      "scenario": "looping_tool_worker",
+      "faultyTokens": 3155,
+      "fixedTokens": 1846,
+      "faultyToolCalls": 10,
+      "fixedToolCalls": 2
+    },
+    {
+      "requestId": "req-25",
+      "scenario": "looping_tool_worker",
+      "faultyTokens": 4986,
+      "fixedTokens": 3493,
+      "faultyToolCalls": 10,
+      "fixedToolCalls": 2
+    },
+    {
+      "requestId": "req-26",
+      "scenario": "empty_retrieval",
+      "faultyTokens": 1249,
+      "fixedTokens": 2635,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-27",
+      "scenario": "empty_retrieval",
+      "faultyTokens": 1061,
+      "fixedTokens": 1753,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-28",
+      "scenario": "empty_retrieval",
+      "faultyTokens": 851,
+      "fixedTokens": 2283,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-29",
+      "scenario": "empty_retrieval",
+      "faultyTokens": 1721,
+      "fixedTokens": 3129,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    },
+    {
+      "requestId": "req-30",
+      "scenario": "empty_retrieval",
+      "faultyTokens": 829,
+      "fixedTokens": 2227,
+      "faultyToolCalls": 0,
+      "fixedToolCalls": 0
+    }
+  ]
+}

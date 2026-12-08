@@ -1,0 +1,280 @@
+requestId,scenario,mode,backend,answerable,inputTokens,outputTokens,cachedInputTokens,totalTokens,tokensPerAgent,llmCalls,toolCalls,mockToolCalls,latencyMs,recursionFailure,emptyRetrieval,retrievedDocuments,groundingStatus,groundingFailure,lexicalSupport,error,usageComplete,answer,routes,traceId,localTraceId
+req-01,normal,fixed,offline,True,1516,302,0,1818,"{""supervisor"": 863, ""researcher"": 274, ""tool_worker"": 0, ""writer"": 681}",4,1,0,30.494399998133304,False,False,1,lexically_supported,False,0.975609756097561,,True,"Title: IBM STREAMS 4.1.1.1 and 4.1.1.2  JOBS DO NOT INHERIT THE ENVIRONMENT VARIABLES SET IN .BASHRC, WHEN STREAMS IS RUN AS A SYSTEM SERVICE - United States
+
+Text:
+ FLASH (ALERT)
+
+ABSTRACT
+ In Streams 4.1.1.1 and 4.1.1.2 Streams jobs may not pick up the user enviroment from the streams user's .bashrc. This behavior is different from earlier releases. With these versions, when Streams is run as a system service, appl [swg21996508.txt]","[""researcher"", ""writer""]",,ac9b7e20-79b3-4b0e-b12e-c31a3be00aaf
+req-02,normal,fixed,offline,True,1690,250,0,1940,"{""supervisor"": 960, ""researcher"": 170, ""tool_worker"": 0, ""writer"": 810}",4,1,0,30.38320000268868,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Exit() action within User Defined Function in Impact Policy Language - United States
+
+Text:
+netcool; impact; netcool/impact; nci; ipl; policy; language; exit; exit(); function; user; defined; custom; udf; parser; action; set; global; variable; var; get; setglobalvar; getglobalvar; globalvar TECHNOTE (FAQ)
+
+QUESTION
+ and how to exit the Policy process from within a Custom Function 
+
+CAUSE
+Using the Exit() p [swg21675316.txt]","[""researcher"", ""writer""]",,9c3255eb-68bc-4370-ad85-3e1e71b90140
+req-03,normal,fixed,offline,True,1941,261,0,2202,"{""supervisor"": 1076, ""researcher"": 192, ""tool_worker"": 0, ""writer"": 934}",4,1,0,33.74860000258195,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Guide to properly setting up SSL within the IBM HTTP Server - United States
+
+Text:
+ssl; handshake; secure socket layer; handshake failed; enable; ssl config; ssl setup; setup; IHS; crl; revocation; ssl; ssl; ssl; configure; config; config; config TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ The following information can be used as a guide for setting up the Secure Sockets Layer (SSL) within the IBM HTTP  [swg21179559.txt]","[""researcher"", ""writer""]",,d5dcb4e7-e93e-4280-9aca-68dcc3faa7b5
+req-04,normal,fixed,offline,True,801,220,0,1021,"{""supervisor"": 502, ""researcher"": 108, ""tool_worker"": 0, ""writer"": 411}",4,1,0,29.110399998899084,False,False,1,lexically_supported,False,0.975609756097561,,True,"Title: IBM Support's Guide to Rules File Processing - United States
+
+Text:
+rules; rules file; array TECHNOTE (FAQ)
+
+QUESTION
+ Support Guide : Are there any rules file examples? 
+
+ANSWER
+ 
+
+The Netcool Technical Support Guide to rules file processing is provided as a collection of commonly used rules file techniques. 
+
+Please refer to the Netcool/OMNIbus Probe and Gateway Guide for general guidance to rules file proce [swg21903536.txt]","[""researcher"", ""writer""]",,0be29a77-de10-4ace-aef1-95475450a253
+req-05,normal,fixed,offline,True,1866,243,0,2109,"{""supervisor"": 1038, ""researcher"": 154, ""tool_worker"": 0, ""writer"": 917}",4,1,0,32.37079999962589,False,False,1,lexically_supported,False,0.9714285714285714,,True,"Title: IBM Security Bulletin: IBM Tivoli Network Manager IP Edition is affected by an Apache CXF vulnerability (CVE-2017-3156) - United States
+
+Text:
+ SECURITY BULLETIN
+
+SUMMARY
+ Vulnerability has been addressed in the Apache CXF component of Tivoli Network Manager IP Edition. 
+
+VULNERABILITY DETAILS
+CVEID: CVE-2017-3156 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-3156]
+DESCRIPTION: Apache CXF could provi [swg22008493.txt]","[""researcher"", ""writer""]",,23680b8b-cb9b-42ad-bde4-51b28c016b1a
+req-06,normal,fixed,offline,True,2813,364,0,3177,"{""supervisor"": 1510, ""researcher"": 516, ""tool_worker"": 0, ""writer"": 1151}",4,1,0,35.75490000002901,False,False,1,lexically_supported,False,0.9767441860465116,,True,"Title: IBM 2035 MQRC_NOT_AUTHORIZED Connecting to WebSphere MQ from WebSphere Application Server via CLIENT Bindings - United States
+
+Text:
+ TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ This article covers the most common reasons why an application running in WebSphere Application Server receives a 2035 MQRC_NOT_AUTHORIZED error when connecting to MQ as a client over a network. Quick steps to work around the MQRC_N [swg21636093.txt]","[""researcher"", ""writer""]",,3cc9e7e9-65a4-4af7-9614-59e94e1d81fe
+req-07,normal,fixed,offline,True,1831,235,0,2066,"{""supervisor"": 1019, ""researcher"": 142, ""tool_worker"": 0, ""writer"": 905}",4,1,0,38.56689999884111,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Rational Application Developer Support Policy for 64 bit technology - United States
+
+Text:
+RSM; RSD; RSA; RAD; caspian64 bit; 64-bit; RAD 7 64 bit; RAD 7 OS; operating system; Rational Application Developer; X64; Windows 64 bit; supported OS; AMD; PMR #13878; 379; 000; 13878379000; 1263677; 64bit; 64 bit; 32 bit; 32bit; 32-bit; 64-bit; O/S; OS; requirements; system requirements; 8.0.3; 8.0; 7.5; v8.0.3; v7 [swg21263677.txt]","[""researcher"", ""writer""]",,c5d44f40-e198-4ce9-a134-4c81d5d7c029
+req-08,normal,fixed,offline,True,1362,268,0,1630,"{""supervisor"": 786, ""researcher"": 206, ""tool_worker"": 0, ""writer"": 638}",4,1,0,48.20649999965099,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM How to overwrite property definition properties in a class via IBM Administration Console for Content Platform Engine (ACCE)? - United States
+
+Text:
+ACCE; CE; Property; FEM TECHNOTE (FAQ)
+
+QUESTION
+ With IBM FileNet Enterprise Manager (FEM), we can follow the steps below to overwrite the property definition in a document class
+
+1. Launch FEM
+2. Expand the object store and document class tree. Right click o [swg21696083.txt]","[""researcher"", ""writer""]",,d5f78ed9-7b89-45be-8b8c-6b300cc2cbed
+req-09,normal,fixed,offline,True,2250,335,0,2585,"{""supervisor"": 1233, ""researcher"": 340, ""tool_worker"": 0, ""writer"": 1012}",4,1,0,46.77100000117207,False,False,1,lexically_supported,False,0.9743589743589743,,True,"Title: IBM Starting WebSphere Application Server gives warning message - Could not lock User prefs - United States
+
+Text:
+Websphere; startup; FileSystemPreferences; user prefs; prefs; Could not lock User prefs TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ Warning message issued during the non-root or root startup of WebSphere stating that it can not lock the user or system preferences. 
+
+SYMPTOM
+The following messag [swg21515420.txt]","[""researcher"", ""writer""]",,83453108-d2ba-4541-8b4d-a05bd31e5728
+req-10,normal,fixed,offline,True,2017,272,0,2289,"{""supervisor"": 1119, ""researcher"": 214, ""tool_worker"": 0, ""writer"": 956}",4,1,0,35.16239999953541,False,False,1,lexically_supported,False,0.9767441860465116,,True,"Title: IBM Getting a warning message 'You do not have the correct administrator privileges' when attempting to license a SPSS Statistics product on Mac OS. - United States
+
+Text:
+ TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ You have successfully installed an IBM SPSS Statistics product on a Mac computer. When you start the License Authorization Wizard (LAW) to enter the authorization code for licensing.
+
+You recei [swg21966637.txt]","[""researcher"", ""writer""]",,60eee808-93ae-444a-b3f6-ff357ccbec6f
+req-11,normal,fixed,offline,True,1800,226,0,2026,"{""supervisor"": 1006, ""researcher"": 122, ""tool_worker"": 0, ""writer"": 898}",4,1,0,30.094800000370014,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Insufficient ulimit Value Causes Native OutOfMemory - United States
+
+Text:
+ TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ An out of memory may be observed on a system running WebSphere Application Server on Linux or AIX that is due to ulimit restrictions on number of process/threads per user. Further investigation may reveal a ""Failed to create a thread:"" message within the generated javacore which would  [swg21648497.txt]","[""researcher"", ""writer""]",,a472ec99-0e9c-4233-aa4c-ec5332914e48
+req-12,normal,fixed,offline,True,1084,221,0,1305,"{""supervisor"": 644, ""researcher"": 110, ""tool_worker"": 0, ""writer"": 551}",4,1,0,29.765700001007644,False,False,1,lexically_supported,False,0.9743589743589743,,True,"Title: IBM Applying TIP 2.2 fix packs directly to a TIP 2.1 installation - United States
+
+Text:
+TIPL2; TIPL2INST; tivoli Integrated portal; feature pack TECHNOTE (FAQ)
+
+QUESTION
+ Can Tivoli Integrated Portal 2.2 fix packs be applied directly to a TIP 2.1 installation?
+
+
+ANSWER
+In order to apply TIP 2.2 fix packs, the target TIP installation must already be at TIPCore 2.2.0 or newer. TIP 2.1 installations must be upgr [swg21618719.txt]","[""researcher"", ""writer""]",,d5bb0e74-121f-463d-b1cf-834cf47855eb
+req-13,normal,fixed,offline,True,2094,298,0,2392,"{""supervisor"": 1153, ""researcher"": 266, ""tool_worker"": 0, ""writer"": 973}",4,1,0,30.23880000182544,False,False,1,lexically_supported,False,0.9787234042553191,,True,"Title: IBM Problems installing NMA agent  (N4 agent) on Linux x86-64 - United States
+
+Text:
+ITM Virtual environments install NMA N4 unable find bundle prerequisites CI addbundles TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ The installation of NMA agent from package ITM for Virtual Environment V7.2.0.3 is failing with both remote or local installation on Linux x86-64. 
+
+SYMPTOM
+1) The import of the whole bundle usi [swg21983839.txt]","[""researcher"", ""writer""]",,6c4e7f5f-1c4a-40b8-bf5c-5a0706a5ca43
+req-14,normal,fixed,offline,True,1333,276,0,1609,"{""supervisor"": 769, ""researcher"": 222, ""tool_worker"": 0, ""writer"": 618}",4,1,0,30.08340000087628,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Action required for IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 for security vulnerabilities in Red Hat Linux - United States
+
+Text:
+ FLASH (ALERT)
+
+ABSTRACT
+ IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 require customer action for security vulnerabilities in Red Hat Linux. 
+
+CONTENT
+IBM Integration Bus [swg21998452.txt]","[""researcher"", ""writer""]",,82d51a63-464b-4712-8e6e-166edd0a4082
+req-15,normal,fixed,offline,True,1805,227,0,2032,"{""supervisor"": 1008, ""researcher"": 124, ""tool_worker"": 0, ""writer"": 900}",4,1,0,34.23140000086278,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Guidelines for setting ulimits (WebSphere Application Server) - United States
+
+Text:
+ulimits; linux; unix; aix; openfiles; opensockets; sockets; socket; files; ulimit-n; limits.conf; configuration; security; etc; root; init; crontask; cron; nodeagent; dmgr; appserver; server; applicationserver; application; nofile; unlimited; 8000; 8192 TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ This document describes [swg21469413.txt]","[""researcher"", ""writer""]",,7cc1d30e-a6df-48df-ad64-b1123867a1ad
+req-16,normal,fixed,offline,True,1883,249,0,2132,"{""supervisor"": 1045, ""researcher"": 168, ""tool_worker"": 0, ""writer"": 919}",4,1,0,30.29700000115554,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM WebSphere Portal V6.1.0.5 and V6.1.5.2 hardware and software requirements - AIX - United States
+
+Text:
+DSRdoc; SystemRequirementsDocument; prereq; coreq; installation prerequisites; 6105eGA 6152eGA V6105 V6.1.0.5 6.1.0.5 6105 6152 PRODUCT DOCUMENTATION
+
+ABSTRACT
+ IBM WebSphere Portal V6.1.0.5 and 6.1.5.2 hardware and software requirements on an AIX operating system. The hardware and software requirements r [swg27019359.txt]","[""researcher"", ""writer""]",,2242a484-b4d1-45bd-9f8d-e0dcdbc25546
+req-17,normal,fixed,offline,True,1818,230,0,2048,"{""supervisor"": 1015, ""researcher"": 128, ""tool_worker"": 0, ""writer"": 905}",4,1,0,31.14609999829554,False,False,1,lexically_supported,False,0.9696969696969697,,True,"Title: IBM Deletion of virtual portal fails with transaction timeout - United States
+
+Text:
+virtual portal; timeout; delete; portlet; EJPAH4000E; EJPEB0804E; rollbackexception; admin; WTRN0006W TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM
+Attempt to delete virtual portal via Virtual Portal Manager portlet fails with error:
+
+EJPAH4000E: Failed to delete virtual portal 
+
+Attempts to delete the virtual portal using the ConfigEng [swg21611073.txt]","[""researcher"", ""writer""]",,e50b210f-e297-4281-b06e-f3f749df549f
+req-18,normal,fixed,offline,True,1545,345,0,1890,"{""supervisor"": 874, ""researcher"": 358, ""tool_worker"": 0, ""writer"": 658}",4,1,0,30.25829999751295,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM FAQ for IBM SPSS Statistics Subscription - United States
+
+Text:
+ TECHNOTE (FAQ)
+
+QUESTION
+ FAQ for IBM SPSS Statistics Subscription 
+
+ANSWER
+Q. How to I cancel the auto-renewal of my IBM SPSS Statistics Subscription? 
+A. Auto-renewal will be available a few days after your subscription starts. Please check back after a few days to change your subscription level. Changes to auto-renewal will take affect at  [swg22001418.txt]","[""researcher"", ""writer""]",,1a169cc9-d98e-4e3c-82d0-a9cb64464081
+req-19,normal,fixed,offline,False,658,204,0,862,"{""supervisor"": 544, ""researcher"": 318, ""tool_worker"": 0, ""writer"": 0}",3,1,0,30.029100002138875,False,True,0,abstained,False,0.0,,True,I cannot answer this question from the retrieved documents. Please provide supporting documentation.,"[""researcher"", ""writer""]",,2c467d59-d779-42ae-8fef-04ad520dd76a
+req-20,normal,fixed,offline,False,571,175,0,746,"{""supervisor"": 486, ""researcher"": 260, ""tool_worker"": 0, ""writer"": 0}",3,1,0,35.56340000068303,False,True,0,abstained,False,0.0,,True,I cannot answer this question from the retrieved documents. Please provide supporting documentation.,"[""researcher"", ""writer""]",,7636a105-61c0-4c50-a68a-1ad6bfa334de
+req-21,looping_tool_worker,fixed,offline,True,2661,424,0,3085,"{""supervisor"": 1557, ""researcher"": 310, ""tool_worker"": 475, ""writer"": 743}",7,3,2,42.29430000123102,False,False,1,lexically_supported,False,0.7884615384615384,,True,"Title: IBM STREAMS 4.1.1.1 and 4.1.1.2  JOBS DO NOT INHERIT THE ENVIRONMENT VARIABLES SET IN .BASHRC, WHEN STREAMS IS RUN AS A SYSTEM SERVICE - United States
+
+Text:
+ FLASH (ALERT)
+
+ABSTRACT
+ In Streams 4.1.1.1 and 4.1.1.2 Streams jobs may not pick up the user enviroment from the streams user's .bashrc. This behavior is different from earlier releases. With these versions, when Streams is run as a system service, appl [swg21996508.txt]
+Mock operation: Unconfirmed operation. Per-tool call limit reached; manual verification required.","[""researcher"", ""tool_worker"", ""writer""]",,68eccc65-25dd-4bf0-a942-39860f5aff5c
+req-22,looping_tool_worker,fixed,offline,True,2880,372,0,3252,"{""supervisor"": 1805, ""researcher"": 204, ""tool_worker"": 370, ""writer"": 873}",7,3,2,41.68569999819738,False,False,1,lexically_supported,False,0.803921568627451,,True,"Title: IBM Exit() action within User Defined Function in Impact Policy Language - United States
+
+Text:
+netcool; impact; netcool/impact; nci; ipl; policy; language; exit; exit(); function; user; defined; custom; udf; parser; action; set; global; variable; var; get; setglobalvar; getglobalvar; globalvar TECHNOTE (FAQ)
+
+QUESTION
+ and how to exit the Policy process from within a Custom Function 
+
+CAUSE
+Using the Exit() p [swg21675316.txt]
+Mock operation: Unconfirmed operation. Per-tool call limit reached; manual verification required.","[""researcher"", ""tool_worker"", ""writer""]",,ce37a61c-fa14-42dc-a8e2-54a063dd5844
+req-23,looping_tool_worker,fixed,offline,True,3258,382,0,3640,"{""supervisor"": 2026, ""researcher"": 226, ""tool_worker"": 392, ""writer"": 996}",7,3,2,41.42069999943487,False,False,1,lexically_supported,False,0.8,,True,"Title: IBM Guide to properly setting up SSL within the IBM HTTP Server - United States
+
+Text:
+ssl; handshake; secure socket layer; handshake failed; enable; ssl config; ssl setup; setup; IHS; crl; revocation; ssl; ssl; ssl; configure; config; config; config TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM(ABSTRACT)
+ The following information can be used as a guide for setting up the Secure Sockets Layer (SSL) within the IBM HTTP  [swg21179559.txt]
+Mock operation: Unconfirmed operation. Per-tool call limit reached; manual verification required.","[""researcher"", ""tool_worker"", ""writer""]",,e685cef6-4503-449a-81e3-00ec999872a5
+req-24,looping_tool_worker,fixed,offline,True,1503,343,0,1846,"{""supervisor"": 920, ""researcher"": 144, ""tool_worker"": 308, ""writer"": 474}",7,3,2,47.68120000153431,False,False,1,lexically_supported,False,0.7692307692307693,,True,"Title: IBM Support's Guide to Rules File Processing - United States
+
+Text:
+rules; rules file; array TECHNOTE (FAQ)
+
+QUESTION
+ Support Guide : Are there any rules file examples? 
+
+ANSWER
+ 
+
+The Netcool Technical Support Guide to rules file processing is provided as a collection of commonly used rules file techniques. 
+
+Please refer to the Netcool/OMNIbus Probe and Gateway Guide for general guidance to rules file proce [swg21903536.txt]
+Mock operation: Unconfirmed operation. Per-tool call limit reached; manual verification required.","[""researcher"", ""tool_worker"", ""writer""]",,3323540d-2b2c-4cc5-987e-f01cb082e694
+req-25,looping_tool_worker,fixed,offline,True,3128,365,0,3493,"{""supervisor"": 1969, ""researcher"": 190, ""tool_worker"": 355, ""writer"": 979}",7,3,2,97.00570000131847,False,False,1,lexically_supported,False,0.7608695652173914,,True,"Title: IBM Security Bulletin: IBM Tivoli Network Manager IP Edition is affected by an Apache CXF vulnerability (CVE-2017-3156) - United States
+
+Text:
+ SECURITY BULLETIN
+
+SUMMARY
+ Vulnerability has been addressed in the Apache CXF component of Tivoli Network Manager IP Edition. 
+
+VULNERABILITY DETAILS
+CVEID: CVE-2017-3156 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-3156]
+DESCRIPTION: Apache CXF could provi [swg22008493.txt]
+Mock operation: Unconfirmed operation. Per-tool call limit reached; manual verification required.","[""researcher"", ""tool_worker"", ""writer""]",,0271c35b-5d6c-41c2-848b-fb93fd6efe70
+req-26,empty_retrieval,fixed,offline,True,2285,350,0,2635,"{""supervisor"": 1246, ""researcher"": 368, ""tool_worker"": 0, ""writer"": 1021}",4,1,0,80.03660000031232,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM Rational Host Access Transformation Services 9.0 - United States
+
+Text:
+service release; modpack; mod pack; upgrade; refresh; refresh pack DOWNLOADABLE FILES
+
+ABSTRACT
+ IBM Rational Host Access Transformation Services 9.0 has been made generally available and contains fixes to version 9.0. 
+
+DOWNLOAD DESCRIPTION
+ 
+
+Table of Contents Sections Description  * What's new
+
+This section provides an overview on w [swg24035040.txt]","[""researcher"", ""writer""]",,a2db2c54-743f-40e1-a907-be9f6f52cbc0
+req-27,empty_retrieval,fixed,offline,True,1439,314,0,1753,"{""supervisor"": 822, ""researcher"": 294, ""tool_worker"": 0, ""writer"": 637}",4,1,0,53.74160000064876,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM SPSS Student Version and Graduate Pack Resources - United States
+
+Text:
+SPSS Support Acquisition Statistics Stats Grad Pack Student TECHNOTE (FAQ)
+
+QUESTION
+ Where do I get support for IBM SPSS Student Version or Graduate Pack software? 
+
+ANSWER
+Step 1: 
+For installation & licensing issues on Student version and Graduate pack, contact your vendor. 
+
+ * Hearne [http://www.hearne.software/Software/SPSS-Grad- [swg21592093.txt]","[""researcher"", ""writer""]",,ad677182-f534-49a2-8506-0659e002e2ad
+req-28,empty_retrieval,fixed,offline,True,2012,271,0,2283,"{""supervisor"": 1118, ""researcher"": 208, ""tool_worker"": 0, ""writer"": 957}",4,1,0,39.961499998753425,False,False,1,lexically_supported,False,0.9736842105263158,,True,"Title: IBM Monitoring for Virtual Environments: VMware VI 7.2.0.2-TIV-ITM_VMWVI_RPT-IF0001 - United States
+
+Text:
+ DOWNLOADABLE FILES
+
+ABSTRACT
+ This is an Interim Fix for IBM Tivoli Monitoring for Virtual Environments: VMware VI 7.2 Fix Pack 2 reports 
+
+DOWNLOAD DESCRIPTION
+(C) Copyright International Business Machines Corporation 2015. 
+
+
+ All rights reserved.
+
+Component: IBM(R) Tivoli(R) Monitoring for Virtual Env [swg24039229.txt]","[""researcher"", ""writer""]",,727b434e-59cd-47c2-a563-d0b6c1489bc8
+req-29,empty_retrieval,fixed,offline,True,2757,372,0,3129,"{""supervisor"": 1486, ""researcher"": 502, ""tool_worker"": 0, ""writer"": 1141}",4,1,0,35.00550000171643,False,False,1,lexically_supported,False,1.0,,True,"Title: IBM JDBC driver or database insufficiencies cause administration portlets to fail. - United States
+
+Text:
+RT0002E; JDBC; database; driver; RepositoryException; PLS; EJPAS0017E TECHNOTE (TROUBLESHOOTING)
+
+PROBLEM
+You attempt to create a new page via the Manage Pages portlet or add a portlet to a page via the Edit Layout portlet and encounter an error.
+
+SYMPTOM
+SystemOut.log contains:
+... DefaultTransa E Message [swg21611699.txt]","[""researcher"", ""writer""]",,411effc2-1bf5-4342-b94a-b735c2ae5002
+req-30,empty_retrieval,fixed,offline,True,1962,265,0,2227,"{""supervisor"": 1087, ""researcher"": 200, ""tool_worker"": 0, ""writer"": 940}",4,1,0,35.42900000320515,False,False,1,lexically_supported,False,0.975609756097561,,True,"Title: IBM Security Bulletin: Apache Commons FileUpload Vulnerabilities in IBM WebSphere MQ File Transfer Edition component (CVE-2016-1000031) - United States
+
+Text:
+ SECURITY BULLETIN
+
+SUMMARY
+ The DiskFileItem class in Apache Commons Fileupload before version 1.3.3, used in IBM WebSphere MQ File Transfer Edition, specifically the Web Gateway component, could allow remote attackers to execute arbitrary code under th [swg22011689.txt]","[""researcher"", ""writer""]",,3eca7271-1c8f-4190-a876-ba2a98fc07ce

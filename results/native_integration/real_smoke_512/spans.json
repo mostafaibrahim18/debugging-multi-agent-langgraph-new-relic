@@ -1,0 +1,256 @@
+[
+  {
+    "name": "Experiment/TechQA/request",
+    "guid": "0cbfaf38de432ce2",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/agent/LangChain/invoke/supervisor",
+    "guid": "e332dda138a7badc",
+    "parentId": "0cbfaf38de432ce2",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"supervisor\"}"
+  },
+  {
+    "name": "TechQA/agent/supervisor",
+    "guid": "a6e3a16e7a23e614",
+    "parentId": "e332dda138a7badc",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/supervisor",
+    "guid": "3ffa6e68aa81e2d5",
+    "parentId": "a6e3a16e7a23e614",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "78be3c9060baf1ef",
+    "parentId": "3ffa6e68aa81e2d5",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "db817ce8d011280d",
+    "parentId": "78be3c9060baf1ef",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/tool/LangChain/run/researcher",
+    "guid": "9b2b16929bd95c10",
+    "parentId": "e332dda138a7badc",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"researcher\"}"
+  },
+  {
+    "name": "Llm/agent/LangChain/invoke/researcher",
+    "guid": "24ed5b8f9057967b",
+    "parentId": "9b2b16929bd95c10",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"researcher\"}"
+  },
+  {
+    "name": "TechQA/agent/researcher",
+    "guid": "595fc12e70809754",
+    "parentId": "24ed5b8f9057967b",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/researcher",
+    "guid": "88a304f618e2457c",
+    "parentId": "595fc12e70809754",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "607cf02ca0e8810b",
+    "parentId": "88a304f618e2457c",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "890fa669c09596e2",
+    "parentId": "607cf02ca0e8810b",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/tool/retrieve",
+    "guid": "8e09fca1a26afb54",
+    "parentId": "595fc12e70809754",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/agent/supervisor",
+    "guid": "0b3471f62da46b9f",
+    "parentId": "e332dda138a7badc",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/supervisor",
+    "guid": "c33cf84c1d9aa976",
+    "parentId": "0b3471f62da46b9f",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "ce0057e1218a9d34",
+    "parentId": "c33cf84c1d9aa976",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "bbe70caad1a17bb2",
+    "parentId": "ce0057e1218a9d34",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/tool/LangChain/run/tool_worker",
+    "guid": "5c2c985f6ebff84f",
+    "parentId": "e332dda138a7badc",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"tool_worker\"}"
+  },
+  {
+    "name": "Llm/agent/LangChain/invoke/tool_worker",
+    "guid": "10bd9890e050b905",
+    "parentId": "5c2c985f6ebff84f",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"tool_worker\"}"
+  },
+  {
+    "name": "TechQA/agent/tool_worker",
+    "guid": "ae735460a8d16595",
+    "parentId": "10bd9890e050b905",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/tool_worker",
+    "guid": "6734f45b276e6c36",
+    "parentId": "ae735460a8d16595",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "4862dc8c1e1e6f16",
+    "parentId": "6734f45b276e6c36",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "25e4515652bd97d1",
+    "parentId": "4862dc8c1e1e6f16",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/tool/LangChain/run/local_lookup",
+    "guid": "b801eed61c941349",
+    "parentId": "10bd9890e050b905",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"local_lookup\"}"
+  },
+  {
+    "name": "TechQA/tool/mock_external_api",
+    "guid": "cb624885e76be0cc",
+    "parentId": "b801eed61c941349",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/agent/tool_worker",
+    "guid": "d964a302da859a63",
+    "parentId": "10bd9890e050b905",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/tool_worker",
+    "guid": "861bf26e6d8aa1a5",
+    "parentId": "d964a302da859a63",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "64c52f7c0a7265bf",
+    "parentId": "861bf26e6d8aa1a5",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "460f8b1cde735f02",
+    "parentId": "64c52f7c0a7265bf",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/tool/LangChain/run/local_lookup",
+    "guid": "63763eda352b4de3",
+    "parentId": "10bd9890e050b905",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"local_lookup\"}"
+  },
+  {
+    "name": "TechQA/tool/mock_external_api",
+    "guid": "950a9c641ee116a4",
+    "parentId": "63763eda352b4de3",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/agent/supervisor",
+    "guid": "02aaac01bf547c09",
+    "parentId": "e332dda138a7badc",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/supervisor",
+    "guid": "f94f866a060c5e8f",
+    "parentId": "02aaac01bf547c09",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "7bd52dad2286ea04",
+    "parentId": "f94f866a060c5e8f",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "47db11b5244da8b4",
+    "parentId": "7bd52dad2286ea04",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/tool/LangChain/run/writer",
+    "guid": "8ae7c1e343f9e7c6",
+    "parentId": "e332dda138a7badc",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"writer\"}"
+  },
+  {
+    "name": "Llm/agent/LangChain/invoke/writer",
+    "guid": "cb6299e80d802718",
+    "parentId": "8ae7c1e343f9e7c6",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50",
+    "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"writer\"}"
+  },
+  {
+    "name": "TechQA/agent/writer",
+    "guid": "2c03c5a4e58dd9c8",
+    "parentId": "cb6299e80d802718",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "TechQA/llm/writer",
+    "guid": "c272d240da2a4d1c",
+    "parentId": "2c03c5a4e58dd9c8",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "379eec860a93088f",
+    "parentId": "c272d240da2a4d1c",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "f5ea9e9e572fef44",
+    "parentId": "379eec860a93088f",
+    "traceId": "ae2aba1f6ae71ae7343844437e45ba50"
+  }
+]

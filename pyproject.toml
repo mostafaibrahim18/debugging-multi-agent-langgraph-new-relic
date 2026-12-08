@@ -1,0 +1,9 @@
+[project]
+name = "langgraph-newrelic-debugging"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+description = "Bounded multi-agent fault experiments with New Relic AI Monitoring"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

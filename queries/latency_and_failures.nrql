@@ -1,0 +1,1 @@
+SELECT average(latencyMs), percentile(latencyMs, 95), filter(count(*), WHERE recursionFailure = true), filter(count(*), WHERE usageComplete = false) FROM TutorialRequest WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' FACET scenario SINCE 1 day ago

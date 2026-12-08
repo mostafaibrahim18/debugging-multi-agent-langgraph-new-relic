@@ -1,0 +1,1 @@
+SELECT count(*) FROM LlmFeedbackMessage WHERE trace_id = 'REPLACE_TRACE_ID' FACET category, rating, message SINCE 1 day ago LIMIT MAX

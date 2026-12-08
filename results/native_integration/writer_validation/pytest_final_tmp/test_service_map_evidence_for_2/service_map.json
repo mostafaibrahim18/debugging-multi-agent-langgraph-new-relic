@@ -1,0 +1,658 @@
+{
+  "status": "verified_locally_with_synthetic_http",
+  "accountIngestionVerified": false,
+  "paidCalls": 0,
+  "networkConnectionsBlocked": true,
+  "runId": "local-synthetic",
+  "requestId": "req-26",
+  "traceId": "64321405ff5b5912e11b7521e2172c24",
+  "scenario": "empty_retrieval",
+  "mode": "faulty",
+  "agentsServiceMapVerified": false,
+  "nativeAgentCount": 3,
+  "agentSubcomponents": [
+    {
+      "spanId": "f0ca32fce4639065",
+      "type": "APM-AI_AGENT",
+      "name": "supervisor"
+    },
+    {
+      "spanId": "b23946815b079203",
+      "type": "APM-AI_AGENT",
+      "name": "researcher"
+    },
+    {
+      "spanId": "293d1714a5ac8eac",
+      "type": "APM-AI_AGENT",
+      "name": "writer"
+    }
+  ],
+  "toolSubcomponents": [
+    {
+      "spanId": "9d9da1d580313fdd",
+      "type": "APM-AI_TOOL",
+      "name": "researcher"
+    },
+    {
+      "spanId": "9a780b08177a4e02",
+      "type": "APM-AI_TOOL",
+      "name": "writer"
+    }
+  ],
+  "nativeAgentEvents": [
+    {
+      "eventType": "LlmAgent",
+      "id": "21471217-6de2-4b62-ab24-84e2995b4a14",
+      "name": "researcher",
+      "span_id": "9d9da1d580313fdd",
+      "trace_id": "64321405ff5b5912e11b7521e2172c24",
+      "vendor": "langchain",
+      "ingest_source": "Python",
+      "duration": 9.996652603149414
+    },
+    {
+      "eventType": "LlmAgent",
+      "id": "6b0f1142-d345-4a07-923a-1261e98a604b",
+      "name": "writer",
+      "span_id": "9a780b08177a4e02",
+      "trace_id": "64321405ff5b5912e11b7521e2172c24",
+      "vendor": "langchain",
+      "ingest_source": "Python",
+      "duration": 11.777162551879883
+    },
+    {
+      "eventType": "LlmAgent",
+      "id": "267a0bff-319f-4416-85c5-18715f48e61c",
+      "name": "supervisor",
+      "span_id": "f8ed7fef1f1502db",
+      "trace_id": "64321405ff5b5912e11b7521e2172c24",
+      "vendor": "langchain",
+      "ingest_source": "Python",
+      "duration": 117.90847778320312
+    }
+  ],
+  "nativeToolEvents": [
+    {
+      "eventType": "LlmTool",
+      "id": "bf80f706-cffa-4d81-a351-9e79bfbf54fb",
+      "run_id": "synthetic-call",
+      "name": "researcher",
+      "agent_name": "supervisor",
+      "span_id": "9d9da1d580313fdd",
+      "trace_id": "64321405ff5b5912e11b7521e2172c24",
+      "vendor": "langchain",
+      "ingest_source": "Python",
+      "duration": 12.007951736450195,
+      "input": {},
+      "output": "[]"
+    },
+    {
+      "eventType": "LlmTool",
+      "id": "42bf260f-c01f-4315-ab22-dc894a369f27",
+      "run_id": "synthetic-call",
+      "name": "writer",
+      "agent_name": "supervisor",
+      "span_id": "9a780b08177a4e02",
+      "trace_id": "64321405ff5b5912e11b7521e2172c24",
+      "vendor": "langchain",
+      "ingest_source": "Python",
+      "duration": 13.334512710571289,
+      "input": {},
+      "output": "Restart the service and reapply its configuration."
+    }
+  ],
+  "creationContexts": [
+    {
+      "name": "researcher",
+      "activeTransaction": true
+    },
+    {
+      "name": "tool_worker",
+      "activeTransaction": true
+    },
+    {
+      "name": "writer",
+      "activeTransaction": true
+    },
+    {
+      "name": "supervisor",
+      "activeTransaction": true
+    }
+  ],
+  "nativeRelationships": [
+    {
+      "name": "supervisor",
+      "spanId": "f0ca32fce4639065",
+      "componentAncestors": []
+    },
+    {
+      "name": "researcher",
+      "spanId": "b23946815b079203",
+      "componentAncestors": [
+        {
+          "type": "APM-AI_TOOL",
+          "name": "researcher"
+        },
+        {
+          "type": "APM-AI_AGENT",
+          "name": "supervisor"
+        }
+      ]
+    },
+    {
+      "name": "writer",
+      "spanId": "293d1714a5ac8eac",
+      "componentAncestors": [
+        {
+          "type": "APM-AI_TOOL",
+          "name": "writer"
+        },
+        {
+          "type": "APM-AI_AGENT",
+          "name": "supervisor"
+        }
+      ]
+    }
+  ],
+  "nativeHierarchyVerified": true,
+  "completionSpanLinks": [
+    {
+      "nativeSpanId": "1aeeca7252158d2f",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "tutorialAgentSpan": "TechQA/agent/supervisor",
+      "tutorialLlmSpanId": "116a84062b40cd19",
+      "nativeAgentLabel": "supervisor",
+      "nearestNativeAgent": "supervisor",
+      "nativeRequestLabel": "req-26",
+      "nativeRunLabel": "local-synthetic",
+      "nativeTutorialSpanId": "116a84062b40cd19",
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "13c00d71d4bf1f18",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "tutorialAgentSpan": "TechQA/agent/researcher",
+      "tutorialLlmSpanId": "22b53a8864769fb0",
+      "nativeAgentLabel": "researcher",
+      "nearestNativeAgent": "researcher",
+      "nativeRequestLabel": "req-26",
+      "nativeRunLabel": "local-synthetic",
+      "nativeTutorialSpanId": "22b53a8864769fb0",
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "36e2a5f42037448f",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "tutorialAgentSpan": "TechQA/agent/supervisor",
+      "tutorialLlmSpanId": "56155d0235bf9e95",
+      "nativeAgentLabel": "supervisor",
+      "nearestNativeAgent": "supervisor",
+      "nativeRequestLabel": "req-26",
+      "nativeRunLabel": "local-synthetic",
+      "nativeTutorialSpanId": "56155d0235bf9e95",
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "f003ac3ce0680902",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "tutorialAgentSpan": "TechQA/agent/writer",
+      "tutorialLlmSpanId": "38fa969bb1de5536",
+      "nativeAgentLabel": "writer",
+      "nearestNativeAgent": "writer",
+      "nativeRequestLabel": "req-26",
+      "nativeRunLabel": "local-synthetic",
+      "nativeTutorialSpanId": "38fa969bb1de5536",
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    }
+  ],
+  "customUsage": [
+    {
+      "agentName": "supervisor",
+      "requestId": "req-26",
+      "runId": "local-synthetic",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "researcher",
+      "requestId": "req-26",
+      "runId": "local-synthetic",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "supervisor",
+      "requestId": "req-26",
+      "runId": "local-synthetic",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "writer",
+      "requestId": "req-26",
+      "runId": "local-synthetic",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "totalTokens": 120
+    }
+  ],
+  "spans": [
+    {
+      "name": "Experiment/TechQA/request",
+      "guid": "f8ed7fef1f1502db",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/agent/LangChain/invoke/supervisor",
+      "guid": "f0ca32fce4639065",
+      "parentId": "f8ed7fef1f1502db",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"supervisor\"}"
+    },
+    {
+      "name": "TechQA/agent/supervisor",
+      "guid": "812ff158eb2eaf7b",
+      "parentId": "f0ca32fce4639065",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "TechQA/llm/supervisor",
+      "guid": "116a84062b40cd19",
+      "parentId": "812ff158eb2eaf7b",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "1aeeca7252158d2f",
+      "parentId": "116a84062b40cd19",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "19c4fd603e844c2a",
+      "parentId": "1aeeca7252158d2f",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/tool/LangChain/run/researcher",
+      "guid": "9d9da1d580313fdd",
+      "parentId": "f0ca32fce4639065",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"researcher\"}"
+    },
+    {
+      "name": "Llm/agent/LangChain/invoke/researcher",
+      "guid": "b23946815b079203",
+      "parentId": "9d9da1d580313fdd",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"researcher\"}"
+    },
+    {
+      "name": "TechQA/agent/researcher",
+      "guid": "af1f64ebc67be656",
+      "parentId": "b23946815b079203",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "TechQA/llm/researcher",
+      "guid": "22b53a8864769fb0",
+      "parentId": "af1f64ebc67be656",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "13c00d71d4bf1f18",
+      "parentId": "22b53a8864769fb0",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "2dd9c331d9aa7d82",
+      "parentId": "13c00d71d4bf1f18",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "TechQA/tool/retrieve",
+      "guid": "ee81e96ca63d3848",
+      "parentId": "af1f64ebc67be656",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "TechQA/agent/supervisor",
+      "guid": "0bba9eecee42f3a5",
+      "parentId": "f0ca32fce4639065",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "TechQA/llm/supervisor",
+      "guid": "56155d0235bf9e95",
+      "parentId": "0bba9eecee42f3a5",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "36e2a5f42037448f",
+      "parentId": "56155d0235bf9e95",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "f1830cc2f3af186d",
+      "parentId": "36e2a5f42037448f",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/tool/LangChain/run/writer",
+      "guid": "9a780b08177a4e02",
+      "parentId": "f0ca32fce4639065",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"writer\"}"
+    },
+    {
+      "name": "Llm/agent/LangChain/invoke/writer",
+      "guid": "293d1714a5ac8eac",
+      "parentId": "9a780b08177a4e02",
+      "traceId": "64321405ff5b5912e11b7521e2172c24",
+      "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"writer\"}"
+    },
+    {
+      "name": "TechQA/agent/writer",
+      "guid": "e2bac1deafde098d",
+      "parentId": "293d1714a5ac8eac",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "TechQA/llm/writer",
+      "guid": "38fa969bb1de5536",
+      "parentId": "e2bac1deafde098d",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "f003ac3ce0680902",
+      "parentId": "38fa969bb1de5536",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "25d51757d6374ddf",
+      "parentId": "f003ac3ce0680902",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    }
+  ],
+  "nativePerAgentAttributionVerified": true,
+  "nativeTokensByApplicationLabel": {
+    "supervisor": 240,
+    "researcher": 120,
+    "writer": 120
+  },
+  "customTokensByAgent": {
+    "supervisor": 240,
+    "researcher": 120,
+    "writer": 120
+  },
+  "labelsScopedToLlmCalls": true,
+  "customDelegations": [
+    {
+      "agentName": "supervisor",
+      "specialist": "researcher",
+      "requestId": "req-26",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    },
+    {
+      "agentName": "supervisor",
+      "specialist": "writer",
+      "requestId": "req-26",
+      "traceId": "64321405ff5b5912e11b7521e2172c24"
+    }
+  ],
+  "applicationResult": {
+    "routes": [
+      "researcher",
+      "writer"
+    ],
+    "mockToolCalls": 0,
+    "recursionFailure": false,
+    "emptyRetrieval": true,
+    "groundingStatus": "unsupported_no_context"
+  },
+  "nativeCompletionCount": 4,
+  "customUsageCount": 4,
+  "nativeFeedbackCount": 1,
+  "traceRelationshipVerified": true,
+  "eventCounts": {
+    "LlmChatCompletionSummary": 4,
+    "LlmChatCompletionMessage": 10,
+    "TutorialLlmUsage": 4,
+    "TutorialActivity": 9,
+    "TutorialDelegation": 2,
+    "TutorialRetrieval": 1,
+    "TutorialToolCall": 1,
+    "LlmAgent": 3,
+    "LlmTool": 2,
+    "TutorialGrounding": 1,
+    "LlmFeedbackMessage": 1,
+    "TutorialRequest": 1
+  },
+  "observedKeys": {
+    "LlmChatCompletionSummary": [
+      "duration",
+      "eventType",
+      "id",
+      "ingest_source",
+      "llm.agentName",
+      "llm.answerable",
+      "llm.backend",
+      "llm.mode",
+      "llm.requestId",
+      "llm.runId",
+      "llm.scenario",
+      "llm.tutorialSpanId",
+      "request.max_tokens",
+      "request.model",
+      "request.temperature",
+      "request_id",
+      "response.choices.finish_reason",
+      "response.headers.llmVersion",
+      "response.headers.ratelimitLimitRequests",
+      "response.headers.ratelimitLimitTokens",
+      "response.headers.ratelimitLimitTokensUsageBased",
+      "response.headers.ratelimitRemainingRequests",
+      "response.headers.ratelimitRemainingTokens",
+      "response.headers.ratelimitRemainingTokensUsageBased",
+      "response.headers.ratelimitResetRequests",
+      "response.headers.ratelimitResetTokens",
+      "response.headers.ratelimitResetTokensUsageBased",
+      "response.model",
+      "response.number_of_messages",
+      "response.organization",
+      "response.usage.completion_tokens",
+      "response.usage.prompt_tokens",
+      "response.usage.total_tokens",
+      "span_id",
+      "timestamp",
+      "trace_id",
+      "vendor"
+    ],
+    "LlmChatCompletionMessage": [
+      "completion_id",
+      "content",
+      "eventType",
+      "id",
+      "ingest_source",
+      "is_response",
+      "llm.agentName",
+      "llm.answerable",
+      "llm.backend",
+      "llm.mode",
+      "llm.requestId",
+      "llm.runId",
+      "llm.scenario",
+      "llm.tutorialSpanId",
+      "request_id",
+      "response.model",
+      "role",
+      "sequence",
+      "span_id",
+      "timestamp",
+      "token_count",
+      "trace_id",
+      "vendor"
+    ],
+    "TutorialLlmUsage": [
+      "agentName",
+      "answerable",
+      "backend",
+      "cachedInputTokens",
+      "eventType",
+      "inputTokens",
+      "localTraceId",
+      "mode",
+      "model",
+      "outputTokens",
+      "requestId",
+      "runId",
+      "scenario",
+      "totalTokens",
+      "traceId",
+      "usageSource"
+    ],
+    "TutorialActivity": [
+      "activity",
+      "agentName",
+      "answerable",
+      "backend",
+      "durationMs",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "status",
+      "traceId"
+    ],
+    "TutorialDelegation": [
+      "agentName",
+      "answerable",
+      "backend",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "specialist",
+      "traceId"
+    ],
+    "TutorialRetrieval": [
+      "agentName",
+      "answerable",
+      "backend",
+      "documentCount",
+      "emptyRetrieval",
+      "eventType",
+      "injected",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "retrievalClass",
+      "runId",
+      "scenario",
+      "traceId"
+    ],
+    "TutorialToolCall": [
+      "agentName",
+      "answerable",
+      "attempt",
+      "backend",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "toolName",
+      "traceId"
+    ],
+    "LlmAgent": [
+      "duration",
+      "eventType",
+      "id",
+      "ingest_source",
+      "name",
+      "span_id",
+      "trace_id",
+      "vendor"
+    ],
+    "LlmTool": [
+      "agent_name",
+      "duration",
+      "eventType",
+      "id",
+      "ingest_source",
+      "input",
+      "name",
+      "output",
+      "run_id",
+      "span_id",
+      "trace_id",
+      "vendor"
+    ],
+    "TutorialGrounding": [
+      "answerable",
+      "backend",
+      "eventType",
+      "groundingFailure",
+      "groundingStatus",
+      "lexicalSupport",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "traceId"
+    ],
+    "LlmFeedbackMessage": [
+      "category",
+      "evaluator",
+      "eventType",
+      "id",
+      "ingest_source",
+      "message",
+      "rating",
+      "requestId",
+      "trace_id"
+    ],
+    "TutorialRequest": [
+      "answer",
+      "answerable",
+      "backend",
+      "cachedInputTokens",
+      "emptyRetrieval",
+      "eventType",
+      "groundingFailure",
+      "groundingStatus",
+      "inputTokens",
+      "latencyMs",
+      "lexicalSupport",
+      "llmCalls",
+      "localTraceId",
+      "mockToolCalls",
+      "mode",
+      "outputTokens",
+      "recursionFailure",
+      "requestId",
+      "retrievedDocuments",
+      "runId",
+      "scenario",
+      "toolCalls",
+      "totalTokens",
+      "traceId",
+      "usageComplete"
+    ]
+  }
+}

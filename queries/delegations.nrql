@@ -1,0 +1,1 @@
+SELECT count(*) FROM TutorialDelegation WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' FACET agentName, specialist, traceId SINCE 1 day ago LIMIT MAX

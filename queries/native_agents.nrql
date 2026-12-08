@@ -1,0 +1,2 @@
+SELECT count(*) FROM LlmAgent WHERE trace_id = 'REPLACE_TRACE_ID' FACET name SINCE 1 day ago LIMIT MAX
+SELECT count(*) FROM LlmTool WHERE trace_id = 'REPLACE_TRACE_ID' FACET name, agent_name SINCE 1 day ago LIMIT MAX

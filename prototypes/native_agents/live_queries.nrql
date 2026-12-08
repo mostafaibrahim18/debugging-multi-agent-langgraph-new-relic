@@ -1,0 +1,15 @@
+-- Account 8826605. These are read-only queries; no rerun is needed.
+-- Expected accepted counts: 4 agents, 4 tools, 8 summaries, 34 messages.
+FROM LlmAgent, LlmTool, LlmChatCompletionSummary, LlmChatCompletionMessage SELECT count(*) WHERE trace_id = 'd40006af2eb6cdcba1182a0b01b25a1f' FACET eventType() SINCE '2026-12-08 09:00:00+0000' UNTIL '2026-12-08 09:15:00+0000'
+
+FROM LlmAgent SELECT count(*) WHERE trace_id = 'd40006af2eb6cdcba1182a0b01b25a1f' FACET name SINCE '2026-12-08 09:00:00+0000' UNTIL '2026-12-08 09:15:00+0000'
+
+FROM LlmTool SELECT count(*) WHERE trace_id = 'd40006af2eb6cdcba1182a0b01b25a1f' FACET name, agent_name SINCE '2026-12-08 09:00:00+0000' UNTIL '2026-12-08 09:15:00+0000'
+
+FROM LlmChatCompletionSummary SELECT count(*), sum(response.usage.total_tokens) WHERE trace_id = 'd40006af2eb6cdcba1182a0b01b25a1f' FACET llm.agentName SINCE '2026-12-08 09:00:00+0000' UNTIL '2026-12-08 09:15:00+0000'
+
+-- NRDB commonly uses trace.id; the SDK's serialized intrinsic is traceId.
+FROM Span SELECT * WHERE trace.id = 'd40006af2eb6cdcba1182a0b01b25a1f' OR traceId = 'd40006af2eb6cdcba1182a0b01b25a1f' SINCE '2026-12-08 09:00:00+0000' UNTIL '2026-12-08 09:15:00+0000' LIMIT MAX
+
+-- Inspect any returned errors for the test application; other apps may appear.
+FROM NrIntegrationError SELECT * SINCE '2026-12-08 09:00:00+0000' UNTIL '2026-12-08 09:15:00+0000' LIMIT MAX

@@ -1,0 +1,37 @@
+{
+  "requestId": "req-21",
+  "scenario": "looping_tool_worker",
+  "mode": "fixed",
+  "backend": "live",
+  "answerable": true,
+  "inputTokens": 3160,
+  "outputTokens": 350,
+  "cachedInputTokens": 0,
+  "totalTokens": 3510,
+  "tokensPerAgent": {
+    "supervisor": 1943,
+    "researcher": 223,
+    "tool_worker": 527,
+    "writer": 817
+  },
+  "llmCalls": 7,
+  "toolCalls": 3,
+  "mockToolCalls": 2,
+  "latencyMs": 8827.085699998861,
+  "recursionFailure": false,
+  "emptyRetrieval": false,
+  "retrievedDocuments": 1,
+  "groundingStatus": "unsupported_heuristic",
+  "groundingFailure": true,
+  "lexicalSupport": 0.8166666666666667,
+  "error": null,
+  "usageComplete": true,
+  "answer": "Yes — this is a known issue in Streams 4.1.1.1 and 4.1.1.2 when Streams is run as a system service. Jobs may not inherit environment variables from the user’s `.bashrc`, so variables like `ODBCINI` may be missing and you can see the SQL error:\n\n- `An SQL operation failed. The SQL state is 08003 ... [unixODBC][Driver Manager]Connnection does not exist.`\n\nWorkaround:\n- Set the needed application environment variables directly on the instance using `streamtool setproperty`:\n  - `streamtool setproperty -d <domain> -i <instance> --application-ev <VARIABLE NAME>=<VARIABLE VALUE>`\n\nThis is documented in IBM’s alert for Streams 4.1.1.1 / 4.1.1.2 [",
+  "routes": [
+    "researcher",
+    "tool_worker",
+    "writer"
+  ],
+  "traceId": "1b2fdc888c35ca5d5746026ede270b42",
+  "localTraceId": "448a2784-4945-448d-9132-6f10da71eb95"
+}

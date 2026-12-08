@@ -1,0 +1,1 @@
+SELECT count(*) FROM TutorialGrounding WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' AND groundingFailure = true FACET traceId, requestId, groundingStatus SINCE 1 day ago LIMIT MAX

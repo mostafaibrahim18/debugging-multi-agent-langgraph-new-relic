@@ -1,0 +1,194 @@
+{
+  "appName": "TechQA Integrated Main - Real GPT-5.4 Mini Smoke",
+  "runId": "real-smoke-c652b083-7379-45da-8e4d-d726c7df494c",
+  "requestId": "req-21",
+  "traceId": "7e9c47a817d445cd85a9f7250bb788c8",
+  "modelRequested": "gpt-5.4-mini-2026-03-17",
+  "modelsReported": [],
+  "completionAttempts": 1,
+  "completedProviderCalls": 0,
+  "inputTokens": null,
+  "outputTokens": null,
+  "cachedInputTokens": null,
+  "estimatedCostUsd": null,
+  "knownUsageCostSubtotalUsd": "0",
+  "usageComplete": false,
+  "budgetLimitUsd": "0.25",
+  "reservedMaximumEstimateUsd": "0.03153",
+  "pricing": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "input_per_million": 0.75,
+    "cached_input_per_million": 0.075,
+    "output_per_million": 4.5,
+    "currency": "USD",
+    "serviceTier": "default",
+    "verifiedDate": "2026-12-08",
+    "source": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "basis": "Standard text tokens; excludes taxes and New Relic fees. No hosted tools."
+  },
+  "perAgent": {},
+  "eventCounts": {
+    "LlmChatCompletionSummary": 1,
+    "LlmChatCompletionMessage": 2,
+    "TutorialActivity": 2,
+    "LlmAgent": 1,
+    "TutorialFailure": 1,
+    "TutorialGrounding": 1,
+    "TutorialRequest": 1
+  },
+  "spanCount": 6,
+  "checks": {
+    "oneSuccessfulRequest": false,
+    "fourNativeAgents": false,
+    "fixedWorkerTwoCalls": false,
+    "sevenProviderCompletions": false,
+    "providerUsageReconciled": false,
+    "requestAndRunLabels": true,
+    "nativeTraceCorrelation": true,
+    "perAgentTokensReconciled": false,
+    "completionAncestry": true,
+    "supervisorWorkerHierarchy": false,
+    "nativeToolOwnership": false,
+    "budgetReservationWithinLimit": true,
+    "providerUsageKnown": false,
+    "originalFilesUnchanged": true
+  },
+  "relationships": [
+    {
+      "name": "supervisor",
+      "spanId": "fdcdf2b0cdff4bcd",
+      "componentAncestors": []
+    }
+  ],
+  "executionErrorClass": null,
+  "applicationError": "APIConnectionError",
+  "accountQueryableIngestionVerified": false,
+  "agentsServiceMapVerified": false,
+  "collector": {
+    "startedUtc": "2026-12-08T14:31:09.494418+00:00",
+    "finishedUtc": "2026-12-08T14:31:29.505702+00:00",
+    "registration": {
+      "active": true,
+      "appName": "TechQA Integrated Main - Real GPT-5.4 Mini Smoke",
+      "entityGuid": "ODgyNjYwNXxBUE18QVBQTElDQVRJT058NTY2MDczNTU3",
+      "accountId": "8826605"
+    },
+    "collectorRequests": [
+      {
+        "method": "preconnect",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "connect",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "agent_settings",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "update_loaded_modules",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "analytic_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "error_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "custom_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "span_event_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "error_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "metric_data",
+        "host": "collector.newrelic.com",
+        "status": 202
+      },
+      {
+        "method": "get_agent_commands",
+        "host": "collector.newrelic.com",
+        "status": 200
+      },
+      {
+        "method": "shutdown",
+        "host": "collector.newrelic.com",
+        "status": 200
+      }
+    ],
+    "submittedBatches": [
+      {
+        "method": "send_custom_events",
+        "count": 9,
+        "acknowledged": true,
+        "eventCounts": {
+          "LlmChatCompletionSummary": 1,
+          "LlmChatCompletionMessage": 2,
+          "TutorialActivity": 2,
+          "LlmAgent": 1,
+          "TutorialFailure": 1,
+          "TutorialGrounding": 1,
+          "TutorialRequest": 1
+        }
+      },
+      {
+        "method": "send_span_events",
+        "count": 6,
+        "acknowledged": true,
+        "traceIds": [
+          "7e9c47a817d445cd85a9f7250bb788c8"
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "accountQueryVerified": false,
+    "agentsServiceMapVerified": false,
+    "rawLogsSuppressed": true
+  },
+  "reportRebuiltOffline": true,
+  "reportingErrorClass": "KeyError",
+  "reportingErrorField": "response.usage.total_tokens",
+  "automaticPaidRetries": 0,
+  "additionalApplicationRequests": 0,
+  "tlsDiagnosis": {
+    "credentialFreeTlsOnly": true,
+    "httpRequestsSent": 0,
+    "proxyEnvironmentPresent": false,
+    "tests": [
+      {
+        "trustStore": "certifi",
+        "tlsHandshakeSucceeded": false,
+        "errorClass": "SSLCertVerificationError",
+        "verifyCode": 20,
+        "certificateVerificationFailed": true
+      },
+      {
+        "trustStore": "system",
+        "tlsHandshakeSucceeded": true,
+        "tlsVersion": "TLSv1.3"
+      }
+    ]
+  },
+  "nextAttemptRequiresApproval": true,
+  "systemTrustTransportFixPreparedButNotExecuted": true,
+  "perAgentAttributionStatus": "Unavailable: no provider usage was returned and no specialist was invoked."
+}

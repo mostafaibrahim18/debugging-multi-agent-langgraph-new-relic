@@ -1,0 +1,100 @@
+{
+  "startedUtc": "2026-12-08T14:31:09.494418+00:00",
+  "finishedUtc": "2026-12-08T14:31:29.505702+00:00",
+  "registration": {
+    "active": true,
+    "appName": "TechQA Integrated Main - Real GPT-5.4 Mini Smoke",
+    "entityGuid": "ODgyNjYwNXxBUE18QVBQTElDQVRJT058NTY2MDczNTU3",
+    "accountId": "8826605"
+  },
+  "collectorRequests": [
+    {
+      "method": "preconnect",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "connect",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "agent_settings",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "update_loaded_modules",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "analytic_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "error_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "custom_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "span_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "error_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "metric_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "get_agent_commands",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "shutdown",
+      "host": "collector.newrelic.com",
+      "status": 200
+    }
+  ],
+  "submittedBatches": [
+    {
+      "method": "send_custom_events",
+      "count": 9,
+      "acknowledged": true,
+      "eventCounts": {
+        "LlmChatCompletionSummary": 1,
+        "LlmChatCompletionMessage": 2,
+        "TutorialActivity": 2,
+        "LlmAgent": 1,
+        "TutorialFailure": 1,
+        "TutorialGrounding": 1,
+        "TutorialRequest": 1
+      }
+    },
+    {
+      "method": "send_span_events",
+      "count": 6,
+      "acknowledged": true,
+      "traceIds": [
+        "7e9c47a817d445cd85a9f7250bb788c8"
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "accountQueryVerified": false,
+  "agentsServiceMapVerified": false,
+  "rawLogsSuppressed": true
+}

@@ -1,0 +1,205 @@
+[
+  {
+    "attempt": 1,
+    "requestBytes": 1576,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_91dbfbec8ea84afd968c206e07baab6e",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd21MwgBaZRy3plJSosEBxj2a7Z",
+    "usage": {
+      "prompt_tokens": 354,
+      "completion_tokens": 14,
+      "total_tokens": 368,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "tool_calls"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.0003285"
+  },
+  {
+    "attempt": 2,
+    "requestBytes": 900,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_a72cf54d67464a38a7aadc631878b47c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd3tsrYF8MQb6Q2SVAIRrlzmlBM",
+    "usage": {
+      "prompt_tokens": 184,
+      "completion_tokens": 39,
+      "total_tokens": 223,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "stop"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.0003135"
+  },
+  {
+    "attempt": 3,
+    "requestBytes": 2975,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_548284a75ae3454e94d48b166c8de80d",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd4UWc20qLPaR3glWOMUtFeyVM1",
+    "usage": {
+      "prompt_tokens": 765,
+      "completion_tokens": 13,
+      "total_tokens": 778,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "tool_calls"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.00063225"
+  },
+  {
+    "attempt": 4,
+    "requestBytes": 1045,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_59fa2cfe07e545488b5a18c6e6d0e8a8",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd5LuAsH7cW48IsAOsfQyXYOSzS",
+    "usage": {
+      "prompt_tokens": 210,
+      "completion_tokens": 61,
+      "total_tokens": 271,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "stop"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.000432"
+  },
+  {
+    "attempt": 5,
+    "requestBytes": 1131,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_9c9b4dbd7b7344f8b1f37d5770d0f806",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd6KAaExHgGwL1O3xHUAmgNRaiJ",
+    "usage": {
+      "prompt_tokens": 225,
+      "completion_tokens": 31,
+      "total_tokens": 256,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "stop"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.00030825"
+  },
+  {
+    "attempt": 6,
+    "requestBytes": 3089,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_0aa058373e00497c83bee823ce6c582c",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd7c23SJhlEyuqcYznUGm16hvNc",
+    "usage": {
+      "prompt_tokens": 785,
+      "completion_tokens": 12,
+      "total_tokens": 797,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "tool_calls"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.00064275"
+  },
+  {
+    "attempt": 7,
+    "requestBytes": 2682,
+    "reservedCostUsd": "0.03153",
+    "httpStatus": 200,
+    "providerRequestId": "req_6cef20a935b141598c1de4258c353e29",
+    "model": "gpt-5.4-mini-2026-03-17",
+    "completionId": "chatcmpl-Esqd83M98eHWTPC0lCi4cHJA4w1c3",
+    "usage": {
+      "prompt_tokens": 637,
+      "completion_tokens": 180,
+      "total_tokens": 817,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "audio_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "audio_tokens": 0,
+        "accepted_prediction_tokens": 0,
+        "rejected_prediction_tokens": 0
+      }
+    },
+    "finishReasons": [
+      "length"
+    ],
+    "serviceTier": "default",
+    "estimatedCostUsd": "0.00128775"
+  }
+]

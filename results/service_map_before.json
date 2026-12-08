@@ -1,0 +1,1044 @@
+{
+  "status": "verified_locally_with_synthetic_http",
+  "accountIngestionVerified": false,
+  "paidCalls": 0,
+  "scenario": "looping_tool_worker",
+  "mode": "faulty",
+  "agentsServiceMapVerified": false,
+  "nativeAgentCount": 0,
+  "agentSubcomponents": [],
+  "toolSubcomponents": [
+    {
+      "spanId": "296f4cf680bad51a",
+      "type": "APM-AI_TOOL",
+      "name": "researcher"
+    },
+    {
+      "spanId": "eabb36d4014580d0",
+      "type": "APM-AI_TOOL",
+      "name": "tool_worker"
+    },
+    {
+      "spanId": "3a434148c0e40c22",
+      "type": "APM-AI_TOOL",
+      "name": "writer"
+    }
+  ],
+  "completionSpanLinks": [
+    {
+      "nativeSpanId": "e6477723c879acf6",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/supervisor",
+      "tutorialLlmSpanId": "ce058b1d0d89cfe6",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "d70c0951ba8b4bac",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/researcher",
+      "tutorialLlmSpanId": "9ef1ead4175ec2fc",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "1e2b0dccc7c6070e",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/supervisor",
+      "tutorialLlmSpanId": "803f7723baa80675",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "217a88afe6beaf6a",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "b534174d81fb0925",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "695e6e918a42da48",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "c3c87f52052a938d",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "b66aa80f5d9539d3",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "42fd7ec7cfd89547",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "02981fa465dfcfd6",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "98bdf04354e2a9e0",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "751f494c421a2c18",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "a750aeb5bfa3c858",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "4f7ef3922211d243",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "f7a9b18ca950d1b5",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "387583c9a9055c32",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "d3427089c4f9732c",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "2bcce842d7128d76",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "0071e934b19beba3",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "491203c515338c03",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "98bce7a732944236",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "ee9d1b0ce7253b25",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/tool_worker",
+      "tutorialLlmSpanId": "bcc94fe956ca039f",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "00f718dcb8414b49",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/supervisor",
+      "tutorialLlmSpanId": "b5f30fafbe3733ab",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    },
+    {
+      "nativeSpanId": "1f4dd42cfe3c3a07",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "tutorialAgentSpan": "TechQA/agent/writer",
+      "tutorialLlmSpanId": "9eb7d626b7fb38ed",
+      "nativeAgentLabel": null,
+      "nativeRequestLabel": null,
+      "nativeRunLabel": null,
+      "nativeTutorialSpanId": null,
+      "providerRequestId": "synthetic-request",
+      "totalTokens": 120
+    }
+  ],
+  "customUsage": [
+    {
+      "agentName": "supervisor",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "researcher",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "supervisor",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "tool_worker",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "supervisor",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    },
+    {
+      "agentName": "writer",
+      "requestId": "req-21",
+      "runId": "local-synthetic",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "totalTokens": 120
+    }
+  ],
+  "spans": [
+    {
+      "name": "Experiment/TechQA/request",
+      "guid": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/supervisor",
+      "guid": "9da1f08dcf602447",
+      "parentId": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/supervisor",
+      "guid": "ce058b1d0d89cfe6",
+      "parentId": "9da1f08dcf602447",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "e6477723c879acf6",
+      "parentId": "ce058b1d0d89cfe6",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "5de7e633ead71805",
+      "parentId": "e6477723c879acf6",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/tool/LangChain/run/researcher",
+      "guid": "296f4cf680bad51a",
+      "parentId": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"researcher\"}"
+    },
+    {
+      "name": "TechQA/agent/researcher",
+      "guid": "60c32cfe93a1dc12",
+      "parentId": "296f4cf680bad51a",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/researcher",
+      "guid": "9ef1ead4175ec2fc",
+      "parentId": "60c32cfe93a1dc12",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "d70c0951ba8b4bac",
+      "parentId": "9ef1ead4175ec2fc",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "0650cc29a94b7565",
+      "parentId": "d70c0951ba8b4bac",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/retrieve",
+      "guid": "5359b50631be2c0c",
+      "parentId": "60c32cfe93a1dc12",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/supervisor",
+      "guid": "f09654209fc1878e",
+      "parentId": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/supervisor",
+      "guid": "803f7723baa80675",
+      "parentId": "f09654209fc1878e",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "1e2b0dccc7c6070e",
+      "parentId": "803f7723baa80675",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "ced912b9621d24ff",
+      "parentId": "1e2b0dccc7c6070e",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/tool/LangChain/run/tool_worker",
+      "guid": "eabb36d4014580d0",
+      "parentId": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"tool_worker\"}"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "a97d5159dbb52287",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "b534174d81fb0925",
+      "parentId": "a97d5159dbb52287",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "217a88afe6beaf6a",
+      "parentId": "b534174d81fb0925",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "75845bdd19b0c8ec",
+      "parentId": "217a88afe6beaf6a",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "111e1f288e39cd9f",
+      "parentId": "a97d5159dbb52287",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "857fa6df069b6d2f",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "c3c87f52052a938d",
+      "parentId": "857fa6df069b6d2f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "695e6e918a42da48",
+      "parentId": "c3c87f52052a938d",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "136bb1e2385ee6ca",
+      "parentId": "695e6e918a42da48",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "b4272f17ed1d2fa0",
+      "parentId": "857fa6df069b6d2f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "aeba88665983e473",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "42fd7ec7cfd89547",
+      "parentId": "aeba88665983e473",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "b66aa80f5d9539d3",
+      "parentId": "42fd7ec7cfd89547",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "061b524e2c36c949",
+      "parentId": "b66aa80f5d9539d3",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "f27cc76d2061002c",
+      "parentId": "aeba88665983e473",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "f3480ae570436e92",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "98bdf04354e2a9e0",
+      "parentId": "f3480ae570436e92",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "02981fa465dfcfd6",
+      "parentId": "98bdf04354e2a9e0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "4f113a722f7ea04b",
+      "parentId": "02981fa465dfcfd6",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "7bf01a97c335a4ed",
+      "parentId": "f3480ae570436e92",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "d7d824a33f16ac74",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "a750aeb5bfa3c858",
+      "parentId": "d7d824a33f16ac74",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "751f494c421a2c18",
+      "parentId": "a750aeb5bfa3c858",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "50b6330d260497b7",
+      "parentId": "751f494c421a2c18",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "0fa7970b672c1e54",
+      "parentId": "d7d824a33f16ac74",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "209a99c3ec5a4710",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "f7a9b18ca950d1b5",
+      "parentId": "209a99c3ec5a4710",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "4f7ef3922211d243",
+      "parentId": "f7a9b18ca950d1b5",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "ea4b78375a6f6c23",
+      "parentId": "4f7ef3922211d243",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "6308a7f89ba324cb",
+      "parentId": "209a99c3ec5a4710",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "8cad03e6ac58457f",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "d3427089c4f9732c",
+      "parentId": "8cad03e6ac58457f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "387583c9a9055c32",
+      "parentId": "d3427089c4f9732c",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "873d069f01393db8",
+      "parentId": "387583c9a9055c32",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "2a531ad652bacb69",
+      "parentId": "8cad03e6ac58457f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "92e9096f71708bfb",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "0071e934b19beba3",
+      "parentId": "92e9096f71708bfb",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "2bcce842d7128d76",
+      "parentId": "0071e934b19beba3",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "f4507ac6385f3728",
+      "parentId": "2bcce842d7128d76",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "b814d31134a1c2d8",
+      "parentId": "92e9096f71708bfb",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "f3e5b4eca0f31e38",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "98bce7a732944236",
+      "parentId": "f3e5b4eca0f31e38",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "491203c515338c03",
+      "parentId": "98bce7a732944236",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "6be9504bf8083e9e",
+      "parentId": "491203c515338c03",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "9153afa3868a79d7",
+      "parentId": "f3e5b4eca0f31e38",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/tool_worker",
+      "guid": "f90e64a10c97195a",
+      "parentId": "eabb36d4014580d0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/tool_worker",
+      "guid": "bcc94fe956ca039f",
+      "parentId": "f90e64a10c97195a",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "ee9d1b0ce7253b25",
+      "parentId": "bcc94fe956ca039f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "d9074f1a06f95671",
+      "parentId": "ee9d1b0ce7253b25",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/tool/mock_external_api",
+      "guid": "20c4cb17ba6df1cb",
+      "parentId": "f90e64a10c97195a",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/agent/supervisor",
+      "guid": "0b47fb0787a32e1d",
+      "parentId": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/supervisor",
+      "guid": "b5f30fafbe3733ab",
+      "parentId": "0b47fb0787a32e1d",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "00f718dcb8414b49",
+      "parentId": "b5f30fafbe3733ab",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "0c1caabaa065ce28",
+      "parentId": "00f718dcb8414b49",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/tool/LangChain/run/writer",
+      "guid": "3a434148c0e40c22",
+      "parentId": "c42e14865a1cca3f",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157",
+      "subcomponent": "{\"type\": \"APM-AI_TOOL\", \"name\": \"writer\"}"
+    },
+    {
+      "name": "TechQA/agent/writer",
+      "guid": "a8fd3e018ef3d8a0",
+      "parentId": "3a434148c0e40c22",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "TechQA/llm/writer",
+      "guid": "9eb7d626b7fb38ed",
+      "parentId": "a8fd3e018ef3d8a0",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "Llm/completion/OpenAI/create",
+      "guid": "1f4dd42cfe3c3a07",
+      "parentId": "9eb7d626b7fb38ed",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "name": "External/synthetic.invalid/httpx/POST",
+      "guid": "44df2f67d85632f1",
+      "parentId": "1f4dd42cfe3c3a07",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    }
+  ],
+  "customDelegations": [
+    {
+      "agentName": "supervisor",
+      "specialist": "researcher",
+      "requestId": "req-21",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "agentName": "supervisor",
+      "specialist": "tool_worker",
+      "requestId": "req-21",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    },
+    {
+      "agentName": "supervisor",
+      "specialist": "writer",
+      "requestId": "req-21",
+      "traceId": "e248d7ec62bb01e9322e9c03ffc3f157"
+    }
+  ],
+  "applicationResult": {
+    "routes": [
+      "researcher",
+      "tool_worker",
+      "writer"
+    ],
+    "mockToolCalls": 10,
+    "recursionFailure": true,
+    "emptyRetrieval": false,
+    "groundingStatus": "lexically_supported"
+  },
+  "nativeCompletionCount": 15,
+  "customUsageCount": 15,
+  "nativeFeedbackCount": 1,
+  "traceRelationshipVerified": true,
+  "eventCounts": {
+    "LlmChatCompletionSummary": 15,
+    "LlmChatCompletionMessage": 42,
+    "TutorialLlmUsage": 15,
+    "TutorialActivity": 41,
+    "TutorialDelegation": 3,
+    "TutorialRetrieval": 1,
+    "TutorialToolCall": 11,
+    "LlmTool": 3,
+    "TutorialWorkerDecision": 10,
+    "TutorialFailure": 1,
+    "TutorialGrounding": 1,
+    "LlmFeedbackMessage": 1,
+    "TutorialRequest": 1
+  },
+  "observedKeys": {
+    "LlmChatCompletionSummary": [
+      "duration",
+      "eventType",
+      "id",
+      "ingest_source",
+      "request.max_tokens",
+      "request.model",
+      "request.temperature",
+      "request_id",
+      "response.choices.finish_reason",
+      "response.headers.llmVersion",
+      "response.headers.ratelimitLimitRequests",
+      "response.headers.ratelimitLimitTokens",
+      "response.headers.ratelimitLimitTokensUsageBased",
+      "response.headers.ratelimitRemainingRequests",
+      "response.headers.ratelimitRemainingTokens",
+      "response.headers.ratelimitRemainingTokensUsageBased",
+      "response.headers.ratelimitResetRequests",
+      "response.headers.ratelimitResetTokens",
+      "response.headers.ratelimitResetTokensUsageBased",
+      "response.model",
+      "response.number_of_messages",
+      "response.organization",
+      "response.usage.completion_tokens",
+      "response.usage.prompt_tokens",
+      "response.usage.total_tokens",
+      "span_id",
+      "timestamp",
+      "trace_id",
+      "vendor"
+    ],
+    "LlmChatCompletionMessage": [
+      "completion_id",
+      "content",
+      "eventType",
+      "id",
+      "ingest_source",
+      "is_response",
+      "request_id",
+      "response.model",
+      "role",
+      "sequence",
+      "span_id",
+      "timestamp",
+      "token_count",
+      "trace_id",
+      "vendor"
+    ],
+    "TutorialLlmUsage": [
+      "agentName",
+      "answerable",
+      "backend",
+      "cachedInputTokens",
+      "eventType",
+      "inputTokens",
+      "localTraceId",
+      "mode",
+      "model",
+      "outputTokens",
+      "requestId",
+      "runId",
+      "scenario",
+      "totalTokens",
+      "traceId",
+      "usageSource"
+    ],
+    "TutorialActivity": [
+      "activity",
+      "agentName",
+      "answerable",
+      "backend",
+      "durationMs",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "status",
+      "traceId"
+    ],
+    "TutorialDelegation": [
+      "agentName",
+      "answerable",
+      "backend",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "specialist",
+      "traceId"
+    ],
+    "TutorialRetrieval": [
+      "agentName",
+      "answerable",
+      "backend",
+      "documentCount",
+      "emptyRetrieval",
+      "eventType",
+      "injected",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "retrievalClass",
+      "runId",
+      "scenario",
+      "traceId"
+    ],
+    "TutorialToolCall": [
+      "agentName",
+      "ambiguous",
+      "answerable",
+      "attempt",
+      "backend",
+      "eventType",
+      "idempotencyKey",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "response",
+      "retryController",
+      "runId",
+      "scenario",
+      "toolName",
+      "traceId"
+    ],
+    "LlmTool": [
+      "agent_name",
+      "duration",
+      "eventType",
+      "id",
+      "ingest_source",
+      "input",
+      "name",
+      "output",
+      "run_id",
+      "span_id",
+      "trace_id",
+      "vendor"
+    ],
+    "TutorialWorkerDecision": [
+      "agentName",
+      "answerable",
+      "attempt",
+      "backend",
+      "controllerDecision",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "modelText",
+      "requestId",
+      "runId",
+      "scenario",
+      "traceId"
+    ],
+    "TutorialFailure": [
+      "agentName",
+      "answerable",
+      "backend",
+      "errorType",
+      "eventType",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "traceId"
+    ],
+    "TutorialGrounding": [
+      "answerable",
+      "backend",
+      "eventType",
+      "groundingFailure",
+      "groundingStatus",
+      "lexicalSupport",
+      "localTraceId",
+      "mode",
+      "requestId",
+      "runId",
+      "scenario",
+      "traceId"
+    ],
+    "LlmFeedbackMessage": [
+      "category",
+      "evaluator",
+      "eventType",
+      "id",
+      "ingest_source",
+      "message",
+      "rating",
+      "requestId",
+      "trace_id"
+    ],
+    "TutorialRequest": [
+      "answer",
+      "answerable",
+      "backend",
+      "cachedInputTokens",
+      "emptyRetrieval",
+      "eventType",
+      "groundingFailure",
+      "groundingStatus",
+      "inputTokens",
+      "latencyMs",
+      "lexicalSupport",
+      "llmCalls",
+      "localTraceId",
+      "mockToolCalls",
+      "mode",
+      "outputTokens",
+      "recursionFailure",
+      "requestId",
+      "retrievedDocuments",
+      "runId",
+      "scenario",
+      "toolCalls",
+      "totalTokens",
+      "traceId",
+      "usageComplete"
+    ]
+  }
+}

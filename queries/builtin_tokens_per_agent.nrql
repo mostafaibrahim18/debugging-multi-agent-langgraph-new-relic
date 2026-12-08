@@ -1,0 +1,1 @@
+SELECT sum(`response.usage.total_tokens`) FROM LlmChatCompletionSummary WHERE `llm.backend` = 'live' AND `llm.runId` = 'REPLACE_RUN_ID' FACET `llm.agentName` SINCE 1 day ago LIMIT MAX

@@ -1,0 +1,12 @@
+SELECT keyset() FROM LlmChatCompletionSummary SINCE 1 day ago
+SELECT keyset() FROM LlmTool SINCE 1 day ago
+SELECT keyset() FROM LlmAgent SINCE 1 day ago
+SELECT keyset() FROM LlmFeedbackMessage SINCE 1 day ago
+SELECT keyset() FROM TutorialLlmUsage SINCE 1 day ago
+SELECT keyset() FROM TutorialRequest SINCE 1 day ago
+SELECT keyset() FROM TutorialToolCall SINCE 1 day ago
+SELECT keyset() FROM TutorialRetrieval SINCE 1 day ago
+SELECT keyset() FROM TutorialGrounding SINCE 1 day ago
+SELECT keyset() FROM TutorialActivity SINCE 1 day ago
+SELECT keyset() FROM TutorialDelegation SINCE 1 day ago
+SELECT keyset() FROM Span SINCE 1 day ago

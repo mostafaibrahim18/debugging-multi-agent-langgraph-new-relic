@@ -1,0 +1,1 @@
+SELECT count(*) FROM TutorialToolCall WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' FACET traceId, toolName SINCE 1 day ago LIMIT MAX

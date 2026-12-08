@@ -1,0 +1,16 @@
+{
+  "networkBlocked": true,
+  "previousResultsAndManifestUnchanged": true,
+  "identicalModelSettings": true,
+  "identicalPrompts": true,
+  "requestCounts": [
+    30,
+    30
+  ],
+  "requestErrors": [
+    0,
+    0
+  ],
+  "liveTelemetry": false,
+  "paidCalls": 0
+}

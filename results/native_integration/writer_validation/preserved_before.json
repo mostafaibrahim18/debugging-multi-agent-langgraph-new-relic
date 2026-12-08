@@ -1,0 +1,206 @@
+[
+    {
+        "sha256":  "7413E4E913A88663A7344F202F9FEFD625FBDC3D8DD1BA41EFADAAD7192E4FE9",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\comparison.json"
+    },
+    {
+        "sha256":  "3614E72B345B655D2B6162614D8D227BCAB4A506DAB6DE35474F9C990BA5ADCA",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\instrumentation_smoke.json"
+    },
+    {
+        "sha256":  "E5555A42711D1A524FCF32BFC6C0069020691F5CA0DBB4DF4C1CB2F5E8A5DDF0",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\service_map_after.json"
+    },
+    {
+        "sha256":  "FCABD4824F6298DF7C32C31BF7A2C8471FCAFCE6E5644FBE5AB48B01CD0C0F8D",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\service_map_before.json"
+    },
+    {
+        "sha256":  "1B93B50413B9B323C51061DA9DCBAC2348E5EB2C7AE592CAB3A235B375E28919",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\comparison.json"
+    },
+    {
+        "sha256":  "50A7503BC3248E3C36802D438F8E050D20B4FE8FE6745BF6A948DACD1C54DDC4",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\instrumentation_manual_precheck.json"
+    },
+    {
+        "sha256":  "224967636206BB4F83ED76B9D380B87667E6F8F919DA7AD702D2BE5D95E8AFE5",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\native_faulty.json"
+    },
+    {
+        "sha256":  "717D380A30798E45827DB94C0696C6BBA913EDD84A47ED0AEC4F28F591B87F48",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\native_fixed.json"
+    },
+    {
+        "sha256":  "DF0C4E65605697EBD42440239CF6D93879DB5A2D34D80D72E5620BC4196FF104",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\preservation.json"
+    },
+    {
+        "sha256":  "4D5783FE2D59854ABBF1F8221E45FF251D8D50530DD9BBED82DAAE2D008E7405",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\smoke_fixed.json"
+    },
+    {
+        "sha256":  "838DDEB26A8073866DF66295D450A00D5FCD7B088B9C4A148B854936F707482D",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\tutorial.executed.ipynb"
+    },
+    {
+        "sha256":  "11DC3D0B04D5CF2177377CF6F63CB0982A0338392E625150344CD8F2F9DF5A13",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\live_smoke\\sdk_evidence.json"
+    },
+    {
+        "sha256":  "38128236F15EB5B3957AD002410EB3D34EEE25AABCCE057B67B2D92C1FACFB18",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\live_smoke\\submission.json"
+    },
+    {
+        "sha256":  "9DD811D6E2677BB9A236660F7AA93BC5E4BF96995551274AE60AE4AAFC96E35E",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_faulty\\events.jsonl"
+    },
+    {
+        "sha256":  "65916F1A1010402E871B6E32F520AE9264DD111DA738B5B543A57C4B25E99C46",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_faulty\\metadata.json"
+    },
+    {
+        "sha256":  "07380D2A668653B4EFECA2F694B9CDC87D5FD73A229D36393291DF84AE69E598",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_faulty\\requests.jsonl"
+    },
+    {
+        "sha256":  "4ED2DD2E1BF0A2A0E30C33B191E75CD304B66052EED3FBABD92B6381C67155A1",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_faulty\\results.csv"
+    },
+    {
+        "sha256":  "D83489A9F68B633ACADC05FB2428D03AB348DF57826E4C72B2720764457AE1AC",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_faulty\\results.json"
+    },
+    {
+        "sha256":  "E6C7BB700D9A7C7179295C8879609A36E4AB55AB9AADCC30EE432D71C2A39D05",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_fixed\\events.jsonl"
+    },
+    {
+        "sha256":  "99596D8D9328FB2707FB26F82BA3BB403F6167A746CCB369FF1584E63C7002B6",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_fixed\\metadata.json"
+    },
+    {
+        "sha256":  "4343A2BF5C56CF21BE30943A8CA503C1CD46A6B9EC45D8E1D81876BA16C02A49",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_fixed\\requests.jsonl"
+    },
+    {
+        "sha256":  "3B05076F37AF2830984CA2247AB40B509294FD54B8913A6133F6332C7362CE26",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_fixed\\results.csv"
+    },
+    {
+        "sha256":  "08D0AFDBE37E0FB75231E5DD0F036F59EC8AADB2DB5487335837AEA1F8FEB638",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\offline_fixed\\results.json"
+    },
+    {
+        "sha256":  "EA313ED19B609DBA6508ABD3FD6B1632D64196F9A3D1E819C26E76A2422A6E43",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\collector_submission.json"
+    },
+    {
+        "sha256":  "4B3DAB7F196B379EA7AB49E347E5D6FE2BA87ACC56E0E18D92730A51389E2DF4",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\native_and_custom_events.json"
+    },
+    {
+        "sha256":  "E7148C74669DC39586B1A0D6B478B31CD928F79AE2543A7CE8A6DDD4E0972FE7",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\preflight.json"
+    },
+    {
+        "sha256":  "1925D4473810B71A735667BAF70F867975A8E9E451F1D3D474B92A0D99DF2B90",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\provider_calls.json"
+    },
+    {
+        "sha256":  "FC6FC18866F8164C8AF7BD0434DD8722128A736416BA75B6EBFD8C8ACCE0D0B3",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\report.md"
+    },
+    {
+        "sha256":  "05F363733CCE5D8C3D2FD91A0CF8483B441BFEBE2F610DE5C9D97B10A56DDBC3",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\request_result.json"
+    },
+    {
+        "sha256":  "9B21A86CFF1EFC01CF635FDB2AC5B3F5071BBF4C515D3731E93CC78032B0C735",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\spans.json"
+    },
+    {
+        "sha256":  "55FFCDB5971F902060B10FCFA5C6209B41C0089B337498BFD2B85E1A33CFB8B6",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\summary.json"
+    },
+    {
+        "sha256":  "F8A6D5AA5B4ECAA8981DB181FCB490FED7E3E2A5855103BA7D118C12B3239618",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke\\tls_diagnostics.json"
+    },
+    {
+        "sha256":  "CAEB882D48574F442FCA84CB1B6E864F6543EE89F854F3A1354579EDBAEFD84E",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\collector_submission.json"
+    },
+    {
+        "sha256":  "0F30793C9CF6CF3F59C1010722555153303BDDA0624FE125835E63E962D73CA8",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\native_and_custom_events.json"
+    },
+    {
+        "sha256":  "417CDAF1CC74C4B63B2A9E3787CC8B64DA46A877583C7970339850D322A60CED",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\preflight.json"
+    },
+    {
+        "sha256":  "6448D8EEBB652BBE33E92D6F1F450C831CB9C1D9EEA84C295D26762331B34F3D",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\provider_calls.json"
+    },
+    {
+        "sha256":  "3A15A5EEF87F95096469C843ECC726EDE2252D787574CA5B887AB37BCF985E59",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\report.md"
+    },
+    {
+        "sha256":  "48A31F9CAD9E1CA777B4FAD6FE988657EC1C19701B91550B0AE7966854A06FC8",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\request_result.json"
+    },
+    {
+        "sha256":  "AF5C054674442CA3D3658BDDE8278A07C9E4BD92284DDBB292DFA053197782FB",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\spans.json"
+    },
+    {
+        "sha256":  "1692423691FEE82A19BE95ACE79A42E3E1689C9659AD2AA5FAAF96AC7B0BA87D",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\native_integration\\real_smoke_attempt_2\\summary.json"
+    },
+    {
+        "sha256":  "149AF981E4AF452EC4E2480EFFF2D080B9F9F9C5837FF57364412621F25DBBE2",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_faulty\\events.jsonl"
+    },
+    {
+        "sha256":  "2165D1A5FF54F82BA91B1448CE164916A707101DA6A09F2DA59A08929A9F0DD2",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_faulty\\metadata.json"
+    },
+    {
+        "sha256":  "72CEFC1F0C23D17D9D5FB1F0C332C3AB80FDBF328343ADCB9E5254718BFAD0BC",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_faulty\\requests.jsonl"
+    },
+    {
+        "sha256":  "28B1C432781175F9C19BE9FFE6C028E5D355766F106C857DD3F0432D9C78A50B",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_faulty\\results.csv"
+    },
+    {
+        "sha256":  "EA486E6DEB3B165E95349D06940CCDCDDC9B9BF47A10E7B666A04DA057D46071",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_faulty\\results.json"
+    },
+    {
+        "sha256":  "9EFF7FFC4C60E9A710518166DA0F50FDD22B624F10F2B0004D4AECA02454B674",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_fixed\\events.jsonl"
+    },
+    {
+        "sha256":  "7FB3FA002FC9E2977C0CADFFBF033AD4A7433C9F538ABAE7ADB53417F534DBBA",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_fixed\\metadata.json"
+    },
+    {
+        "sha256":  "E10FA8C316A1E01037B0E40F9986D40E651E7783D72F3F95F599D99E0E0D034C",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_fixed\\requests.jsonl"
+    },
+    {
+        "sha256":  "B93C03798D818DDCA69F7BAEBC931E6E11D60363968141A61C37605DACFABEA4",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_fixed\\results.csv"
+    },
+    {
+        "sha256":  "65661CD473D33CE6008C4DF548D5FA815AA35B08BB44CECD0A167C30677387DC",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\results\\offline_fixed\\results.json"
+    },
+    {
+        "sha256":  "652AE18EBA41D81B6DB6C666AD730999AA8C06A3E2F5399575065BE05494A2EA",
+        "path":  "D:\\Work\\ContentCode\\Debugging a Multi-Agent LangGraph App with New Relic AI Monitoring\\code\\experiments\\request_manifest.json"
+    }
+]

@@ -1,0 +1,19 @@
+{
+  "credentialFreeTlsOnly": true,
+  "httpRequestsSent": 0,
+  "proxyEnvironmentPresent": false,
+  "tests": [
+    {
+      "trustStore": "certifi",
+      "tlsHandshakeSucceeded": false,
+      "errorClass": "SSLCertVerificationError",
+      "verifyCode": 20,
+      "certificateVerificationFailed": true
+    },
+    {
+      "trustStore": "system",
+      "tlsHandshakeSucceeded": true,
+      "tlsVersion": "TLSv1.3"
+    }
+  ]
+}

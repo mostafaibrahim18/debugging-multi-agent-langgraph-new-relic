@@ -1,0 +1,31 @@
+{
+  "runId": "35cd98eb-0a57-48ba-a2c7-74f10eba5e5e",
+  "mode": "faulty",
+  "backend": "offline",
+  "settings": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "none",
+    "temperature": 0.0,
+    "max_output_tokens": 512,
+    "max_input_chars": 14000,
+    "max_llm_calls": 24,
+    "graph_recursion_limit": 16,
+    "worker_recursion_limit": 10,
+    "tool_safety_limit": 12,
+    "fixed_tool_limit": 2,
+    "retrieval_k": 2,
+    "context_chars": 5000,
+    "max_requests": 30
+  },
+  "python": "3.13.7",
+  "manifestSha256": "652ae18eba41d81b6db6c666ad730999aa8c06a3e2f5399575065be05494a2ea",
+  "corpusSha256": "ef42b1ad578540b4c69029b1cb56fcb687d8fabc79918595eaf5cd9ee6e059bd",
+  "datasetRevision": "0b5bbc84b7f07d6d09d063130e90b716d8d4a32a",
+  "promptsSha256": "e9ac770469b5e789a8bb90dfb00158b0ab38061fcca2a8114d71a381159330ab",
+  "codeSha256": "b45a087c4d7bac9fa81c833dacc3cf4d476ae921999df80428083f8c6d4ba2be",
+  "requirementsSha256": "60b61e1a9fae5daf68152980457df28c8653d9d96496ce35f7a2565c080ea30a",
+  "endpointSha256": "d9617135d6fdd0a2cde722d637a1dfcc3da37515708b3ea5d66ae607c8ac785e",
+  "limit": 30,
+  "newRelicEnabled": false,
+  "measurement": "SIMULATION: character-based token estimates; no API spend"
+}

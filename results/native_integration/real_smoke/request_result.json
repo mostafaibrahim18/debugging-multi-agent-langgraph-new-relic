@@ -1,0 +1,33 @@
+{
+  "requestId": "req-21",
+  "scenario": "looping_tool_worker",
+  "mode": "fixed",
+  "backend": "live",
+  "answerable": true,
+  "inputTokens": 0,
+  "outputTokens": 0,
+  "cachedInputTokens": 0,
+  "totalTokens": 0,
+  "tokensPerAgent": {
+    "supervisor": 0,
+    "researcher": 0,
+    "tool_worker": 0,
+    "writer": 0
+  },
+  "llmCalls": 1,
+  "toolCalls": 0,
+  "mockToolCalls": 0,
+  "latencyMs": 680.3230000004987,
+  "recursionFailure": false,
+  "emptyRetrieval": false,
+  "retrievedDocuments": null,
+  "groundingStatus": "not_evaluated",
+  "groundingFailure": false,
+  "lexicalSupport": 0.0,
+  "error": "APIConnectionError",
+  "usageComplete": false,
+  "answer": "",
+  "routes": [],
+  "traceId": "7e9c47a817d445cd85a9f7250bb788c8",
+  "localTraceId": "4b3d8ef9-941b-424e-902f-fcb049217803"
+}

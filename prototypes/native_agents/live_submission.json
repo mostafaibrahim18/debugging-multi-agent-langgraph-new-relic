@@ -1,0 +1,88 @@
+{
+  "startedUtc": "2026-12-08T09:05:46.993028+00:00",
+  "finishedUtc": "2026-12-08T09:05:57.305703+00:00",
+  "registration": {
+    "active": true,
+    "appName": "Native Agent Prototype - Synthetic Live",
+    "entityGuid": "ODgyNjYwNXxBUE18QVBQTElDQVRJT058NTcxMTYwNzg1",
+    "accountId": "8826605"
+  },
+  "collectorRequests": [
+    {
+      "method": "preconnect",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "connect",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "agent_settings",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "analytic_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "custom_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "update_loaded_modules",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "span_event_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "metric_data",
+      "host": "collector.newrelic.com",
+      "status": 202
+    },
+    {
+      "method": "get_agent_commands",
+      "host": "collector.newrelic.com",
+      "status": 200
+    },
+    {
+      "method": "shutdown",
+      "host": "collector.newrelic.com",
+      "status": 200
+    }
+  ],
+  "submittedBatches": [
+    {
+      "method": "send_custom_events",
+      "count": 50,
+      "acknowledged": true,
+      "eventCounts": {
+        "LlmChatCompletionSummary": 8,
+        "LlmChatCompletionMessage": 34,
+        "LlmAgent": 4,
+        "LlmTool": 4
+      }
+    },
+    {
+      "method": "send_span_events",
+      "count": 25,
+      "acknowledged": true,
+      "traceIds": [
+        "d40006af2eb6cdcba1182a0b01b25a1f"
+      ]
+    }
+  ],
+  "diagnostics": [],
+  "accountQueryVerified": false,
+  "agentsServiceMapVerified": false,
+  "rawLogsSuppressed": true,
+  "executionErrorClass": null
+}

@@ -1,0 +1,1 @@
+SELECT sum(`response.usage.total_tokens`) FROM LlmChatCompletionSummary WHERE trace_id = 'REPLACE_TRACE_ID' FACET `request.model` SINCE 1 day ago LIMIT MAX

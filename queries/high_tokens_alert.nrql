@@ -1,0 +1,1 @@
+SELECT max(totalTokens) FROM TutorialRequest WHERE backend = 'live' AND usageComplete = true FACET traceId

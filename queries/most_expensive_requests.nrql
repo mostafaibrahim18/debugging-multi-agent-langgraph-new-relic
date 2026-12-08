@@ -1,0 +1,1 @@
+SELECT max(totalTokens) FROM TutorialRequest WHERE backend = 'live' AND runId = 'REPLACE_RUN_ID' FACET requestId, traceId SINCE 1 day ago LIMIT MAX

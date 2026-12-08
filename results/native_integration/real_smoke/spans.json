@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Experiment/TechQA/request",
+    "guid": "7e0eb6d76fe5a4b0",
+    "traceId": "7e9c47a817d445cd85a9f7250bb788c8"
+  },
+  {
+    "name": "Llm/agent/LangChain/invoke/supervisor",
+    "guid": "fdcdf2b0cdff4bcd",
+    "parentId": "7e0eb6d76fe5a4b0",
+    "traceId": "7e9c47a817d445cd85a9f7250bb788c8",
+    "subcomponent": "{\"type\": \"APM-AI_AGENT\", \"name\": \"supervisor\"}"
+  },
+  {
+    "name": "TechQA/agent/supervisor",
+    "guid": "e28072b61ae96550",
+    "parentId": "fdcdf2b0cdff4bcd",
+    "traceId": "7e9c47a817d445cd85a9f7250bb788c8"
+  },
+  {
+    "name": "TechQA/llm/supervisor",
+    "guid": "888208ae0af20426",
+    "parentId": "e28072b61ae96550",
+    "traceId": "7e9c47a817d445cd85a9f7250bb788c8"
+  },
+  {
+    "name": "Llm/completion/OpenAI/create",
+    "guid": "b7c4bac9c44f1dba",
+    "parentId": "888208ae0af20426",
+    "traceId": "7e9c47a817d445cd85a9f7250bb788c8"
+  },
+  {
+    "name": "External/api.openai.com/httpx/POST",
+    "guid": "5bed68858fb2ec9d",
+    "parentId": "b7c4bac9c44f1dba",
+    "traceId": "7e9c47a817d445cd85a9f7250bb788c8"
+  }
+]

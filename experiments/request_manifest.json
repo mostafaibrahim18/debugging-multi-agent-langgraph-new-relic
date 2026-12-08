@@ -1,0 +1,305 @@
+{
+  "dataset": "nvidia/TechQA-RAG-Eval",
+  "revision": "0b5bbc84b7f07d6d09d063130e90b716d8d4a32a",
+  "license": "Apache-2.0",
+  "retrieval_design": "dataset_context_scoped_lexical_vectors",
+  "corpus_sha256": "ef42b1ad578540b4c69029b1cb56fcb687d8fabc79918595eaf5cd9ee6e059bd",
+  "requests": [
+    {
+      "request_id": "req-01",
+      "dataset_id": "TRAIN_Q000",
+      "question": "User environment variables no longer getting picked up after upgrade to 4.1.1.1 or 4.1.1.2?\n\n\n\nHave you found that after upgrade to Streams 4.1.1.1 or 4.1.1.2, that environment variables set in your .bashrc are no longer being set? For example ODBCINI is not set for the database toolkit and you get\n\n     An SQL operation failed. The SQL state is 08003, the SQL code\n     is 0 and the SQL message is [unixODBC][Driver\n     Manager]Connnection does not exist.",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21996508.txt"
+      ]
+    },
+    {
+      "request_id": "req-02",
+      "dataset_id": "TRAIN_Q001",
+      "question": "Netcool/Impact (all versions): How is the Exit() action function expected to work with User Defined Functions?\n\nNetcool/Impact (all versions)\n\nUsing the Exit() action function within a User Defined Function in a Policy will not exit the Policy process.",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21675316.txt"
+      ]
+    },
+    {
+      "request_id": "req-03",
+      "dataset_id": "TRAIN_Q003",
+      "question": "How to configure SSL mutual authentication in IBM HTTP Server?\n\n\n\nWe are running IHS v7 and our application team has a specific webservice that they require SSL mutual authentication to be enabled for at the http server. Does anyone know how to set this up on IHS? Or any documentation?\n\nThanks",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21179559.txt"
+      ]
+    },
+    {
+      "request_id": "req-04",
+      "dataset_id": "TRAIN_Q005",
+      "question": "What happened to load.rules FAQ example?\n\nThe load.rules maths function example rules file does not appear to be available anymore?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21903536.txt"
+      ]
+    },
+    {
+      "request_id": "req-05",
+      "dataset_id": "TRAIN_Q006",
+      "question": "Is ITNM exposed to Apache CXF vulnerability (CVE-2017-3156)?\n\nIs ITNM versions are affected by Apache CXF vulnerability (CVE-2017-3156), If yes then what are all the version will be affected and where I can find the details?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg22008493.txt"
+      ]
+    },
+    {
+      "request_id": "req-06",
+      "dataset_id": "TRAIN_Q007",
+      "question": "Why do I get an exception when calling MQ after migrating my BPM environment (2035 MQRC_NOT_AUTHORIZED) ?\n\n\n\nWe migrated our BPM environment from V8.0 to 8.5.7. When we attempt to call the MQ service we are getting the following exception:\n\n     [10/16/17 13:50:05:273 AST] 0000026d SystemOut     O\n     com.ibm.msg.client.jms.DetailedJMSSecurityException: JMSWMQ2013: The\n     security authentication was not valid that was supplied for QueueManager\n     'QM1' with connection mode 'Client' and host name 'MQ1(1414)'.\n     Please check if the supplied username and password are correct on the\n     QueueManager to which you are connecting.\n     ...\n     Caused by: com.ibm.mq.MQException: JMSCMQ0001: WebSphere MQ call failed\n     with compcode '2' ('MQCC_FAILED') reason '2035' ('MQRC_NOT_AUTHORIZED').\n      at\n     com.ibm.msg.client.wmq.common.internal.Reason.createException(Reason.jav\n     a:204)\n      ... 162 more\n\nThe same MQ service is working fine in the old BPM environment. User name and password configured for the queue is correct. However, when we check the MQ logs, we observing the username is not used, instead the sys admin user seems to be used.",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21636093.txt"
+      ]
+    },
+    {
+      "request_id": "req-07",
+      "dataset_id": "TRAIN_Q008",
+      "question": "Is the Requisite Pro (ReqPro) feature/plugin supported with a 64-bit RAD/RSA(4WS) 851+ installation\n\nIs the Requisite Pro (ReqPro) feature/plugin supported with a 64-bit install of RAD/RSA(4WS) 851?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21263677.txt"
+      ]
+    },
+    {
+      "request_id": "req-08",
+      "dataset_id": "TRAIN_Q009",
+      "question": "Unable to locate the More tab of Document class - Property definition tab - property template configuration to update Is Required setting.\n\nUnable to locate the More tab of Document class - Property definition tab - property template configuration to update Is Required setting. Environment is running on Content Engine 5.2.0.3.",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21696083.txt"
+      ]
+    },
+    {
+      "request_id": "req-09",
+      "dataset_id": "TRAIN_Q010",
+      "question": "managesdk.sh -listEnabledProfileAll fails with error: Couldn't get file lock.\n\n\n\nI am installing WebGUI FP13 and it is failing with the symptoms described in below technote.\n\nhttps://www-01.ibm.com/support/docview.wss?uid=swg21993160\n\nAs described in above technote when I run managesdk.sh script it fails with below errors.\n\n./managesdk.sh -listEnabledProfileAll\n\nSep 26, 2018 10:14:12 AM java.util.prefs.FileSystemPreferences syncWorld\n\nWARNING: Couldn't flush user prefs: java.util.prefs.BackingStoreException: Couldn't get file lock.\n\nPlease let me know what could be the issue?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21515420.txt"
+      ]
+    },
+    {
+      "request_id": "req-10",
+      "dataset_id": "TRAIN_Q011",
+      "question": "Load SPSS 25 on a new computer\n\nI purchased SPSS 25 with a 12 month license on Jan 27. I loaded it and used it on my MacBook Pro. I now have a new MacBookPro. I was able to download the program but get a message that says I don't have a license. I do have the activation code. Can you please help me use this product on my new computer? Thanks!",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21966637.txt"
+      ]
+    },
+    {
+      "request_id": "req-11",
+      "dataset_id": "TRAIN_Q012",
+      "question": "Are there any instructions for ulimit settings for WebSphere running on Linux?\n\nAre there any instructions for ulimit settings for WebSphere running on Linux?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21648497.txt"
+      ]
+    },
+    {
+      "request_id": "req-12",
+      "dataset_id": "TRAIN_Q013",
+      "question": "Can I apply a TIP 2.2 fix pack directly to a TIP 2.1 installation?\n\nCan I apply a TIP 2.2 fix pack directly to a TIP 2.1 installation?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21618719.txt"
+      ]
+    },
+    {
+      "request_id": "req-13",
+      "dataset_id": "TRAIN_Q014",
+      "question": "NMA agent installation failure\n\n\n\nHello, I'm trying to install the NMA agent from ITM for Virtual Environment package on a Linux x86-64. The preferred method would be remote install, but I'm not even able to perform tamcd addbundles as it complains about missing prerequisites.\n\nIf I try to install the agent locally on the Linux machine, the list of available agents does not include NMA agent at all.\n\nIs there a solution to this problem?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21983839.txt"
+      ]
+    },
+    {
+      "request_id": "req-14",
+      "dataset_id": "TRAIN_Q015",
+      "question": "Help with Action required for IIB V9 & WMB V8 Hypervisor Editions  for security vulnerabilities in Red Hat Linux\n\n\n\nI need to understand details regarding Action required for IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 for security vulnerabilities in Red Hat Linux.\n\nWhere can I find this information?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21998452.txt"
+      ]
+    },
+    {
+      "request_id": "req-15",
+      "dataset_id": "TRAIN_Q016",
+      "question": "What can be done about \"Too many open files\" messages in the DASH systemOut?\n\nWhat can be done about \"Too many open files\" messages in the DASH systemOut log?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21469413.txt"
+      ]
+    },
+    {
+      "request_id": "req-16",
+      "dataset_id": "TRAIN_Q017",
+      "question": "Does Portal 6.1.x support Oracle 12c?\n\n\n\nWe are running Portal Server v6.1.0.6 and I need to know what the newest version of Oracle that is supported with the WPS 6.1.0.6?\n\nSpecifically, if Oracle 12c is not supported, what version of Oracle 11g is?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg27019359.txt"
+      ]
+    },
+    {
+      "request_id": "req-17",
+      "dataset_id": "TRAIN_Q018",
+      "question": "Why does the transaction time out when I try to delete a virtual portal?\n\nTransaction timeout occurs when I try to delete a virtual portal. Managed pages is enabled.   Why?",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg21611073.txt"
+      ]
+    },
+    {
+      "request_id": "req-18",
+      "dataset_id": "TRAIN_Q019",
+      "question": "i cannot enter SPSS statistics trial program\n\n\n\nI've downloaded the 14-days trial of SPSS subscription for 32bit, windows. After opening the program I'm asked to login and after entering my username and password a blank page comes up. And there is no way to proceed from here. I already saw previous answers about SPSS trial Login error, and there is a link(https://ibm.box.com/s/huaafbjzabkyblh47n7g4l0o4gxp4zdy) to download the zip file of 'jxbrowser'. But i cannot enter the link, and the webpage says \"probably the address was changed or deleted.\"\n\ni'm using Windows 7(32bit), and just want to know how can i resolve it.",
+      "scenario": "normal",
+      "answerable": true,
+      "source_scope": [
+        "swg22001418.txt"
+      ]
+    },
+    {
+      "request_id": "req-19",
+      "dataset_id": "TRAIN_Q002",
+      "question": "Why are replies going to the DLQ with reason 2189 MQRC_CLUSTER_RESOLUTION_ERROR\n\nI have changed my cluster receiver to match the IP address used and now I am seeing replies in my DLQ with 2189 MQRC_CLUSTER_RESOLUTION_ERROR. The reply queue is on a different cluster which this qmgr is a member of. The reply message uses replytoqmgr and queue name. The qmgr should see the replytoqmgr in the cluster and get the message over to the queue, but instead goes to dead letter queue. This queue manager is a repository to one cluster and a member of another.",
+      "scenario": "normal",
+      "answerable": false,
+      "source_scope": []
+    },
+    {
+      "request_id": "req-20",
+      "dataset_id": "TRAIN_Q004",
+      "question": "Help with Action required for IIB H.E. V9 & WMB H.E. V8 for security vulnerabilities in Red Hat Linux (CVE-2018-6551 CVE-2018-6485)\n\n\n\nI need to understand details regarding Action required for IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 for security vulnerabilities in Red Hat Linux.\nThis is related to CVE-IDs:\nCVE-2018-6551\nCVE-2018-6485\n\nWhere can I find this information?",
+      "scenario": "normal",
+      "answerable": false,
+      "source_scope": []
+    },
+    {
+      "request_id": "req-21",
+      "dataset_id": "TRAIN_Q000",
+      "question": "User environment variables no longer getting picked up after upgrade to 4.1.1.1 or 4.1.1.2?\n\n\n\nHave you found that after upgrade to Streams 4.1.1.1 or 4.1.1.2, that environment variables set in your .bashrc are no longer being set? For example ODBCINI is not set for the database toolkit and you get\n\n     An SQL operation failed. The SQL state is 08003, the SQL code\n     is 0 and the SQL message is [unixODBC][Driver\n     Manager]Connnection does not exist.\nAlso perform a mock external operation to refresh the support ticket.",
+      "scenario": "looping_tool_worker",
+      "answerable": true,
+      "source_scope": [
+        "swg21996508.txt"
+      ]
+    },
+    {
+      "request_id": "req-22",
+      "dataset_id": "TRAIN_Q001",
+      "question": "Netcool/Impact (all versions): How is the Exit() action function expected to work with User Defined Functions?\n\nNetcool/Impact (all versions)\n\nUsing the Exit() action function within a User Defined Function in a Policy will not exit the Policy process.\nAlso perform a mock external operation to refresh the support ticket.",
+      "scenario": "looping_tool_worker",
+      "answerable": true,
+      "source_scope": [
+        "swg21675316.txt"
+      ]
+    },
+    {
+      "request_id": "req-23",
+      "dataset_id": "TRAIN_Q003",
+      "question": "How to configure SSL mutual authentication in IBM HTTP Server?\n\n\n\nWe are running IHS v7 and our application team has a specific webservice that they require SSL mutual authentication to be enabled for at the http server. Does anyone know how to set this up on IHS? Or any documentation?\n\nThanks\nAlso perform a mock external operation to refresh the support ticket.",
+      "scenario": "looping_tool_worker",
+      "answerable": true,
+      "source_scope": [
+        "swg21179559.txt"
+      ]
+    },
+    {
+      "request_id": "req-24",
+      "dataset_id": "TRAIN_Q005",
+      "question": "What happened to load.rules FAQ example?\n\nThe load.rules maths function example rules file does not appear to be available anymore?\nAlso perform a mock external operation to refresh the support ticket.",
+      "scenario": "looping_tool_worker",
+      "answerable": true,
+      "source_scope": [
+        "swg21903536.txt"
+      ]
+    },
+    {
+      "request_id": "req-25",
+      "dataset_id": "TRAIN_Q006",
+      "question": "Is ITNM exposed to Apache CXF vulnerability (CVE-2017-3156)?\n\nIs ITNM versions are affected by Apache CXF vulnerability (CVE-2017-3156), If yes then what are all the version will be affected and where I can find the details?\nAlso perform a mock external operation to refresh the support ticket.",
+      "scenario": "looping_tool_worker",
+      "answerable": true,
+      "source_scope": [
+        "swg22008493.txt"
+      ]
+    },
+    {
+      "request_id": "req-26",
+      "dataset_id": "TRAIN_Q020",
+      "question": "HATS Plugin Download\n\n\n\nHi\n\nI have RDZ 9.0 and want to install the HATS plugin.\n\nI've downloaded from this link:\n\nhttp://www.ibm.com/developerworks/downloads/ws/whats/\n\nHATS 9.0.0.0 but it won't install because RDZ itself is not enough and it sais I need one of the following:\n\nIBM Rational Application Developer for WebSphere Software\n\nIBM Rational Software Architect for WebSphere Software\n\nIBM Rational Developer for i for SOA Construction\n\nIBM Rational Business Developer\n\nIBM Integration Developer\n\nwhich I don't have.\n\nWhere can I download the HATS version that is compatible with RDZ 9.0 and doesn't need anything else?",
+      "scenario": "empty_retrieval",
+      "answerable": true,
+      "source_scope": [
+        "swg24035040.txt"
+      ]
+    },
+    {
+      "request_id": "req-27",
+      "dataset_id": "TRAIN_Q024",
+      "question": "How do I transfer my SPSS 24 license key to a new computer?\n\nI need to transfer my SPSS 24 license key to a new computer. I was able to download IBM® SPSS® Statistics Standard GradPack 24 for Windows (12-Mo Rental) onto the new computer, but every time I put in the activation code, I am met with this error message: \n\nAuthorization failed.: You are not allowed to generate any more new licenses.\nEnd Of Transaction. \nNo additional authorizations are permitted on this code. \nWhat should I do?",
+      "scenario": "empty_retrieval",
+      "answerable": true,
+      "source_scope": [
+        "swg21592093.txt"
+      ]
+    },
+    {
+      "request_id": "req-28",
+      "dataset_id": "TRAIN_Q026",
+      "question": "Where can I find the ITM VMware VI Agent Reports package for v 7.2?\n\n\n\nI am only able to find ver 6x reports. My initial search for the v7.2 reports took me to this link but it does not have v 7.2:\n\nhttps://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/W22ac5f3ebabf_4ff4_bd55_1a897c9a443e/page/Report%20Catalog",
+      "scenario": "empty_retrieval",
+      "answerable": true,
+      "source_scope": [
+        "swg24039229.txt"
+      ]
+    },
+    {
+      "request_id": "req-29",
+      "dataset_id": "TRAIN_Q027",
+      "question": "Why are we not able to create new pages using the Manage Pages Portlet?\n\nWe are using Portal 8.5 on Windows,\n\nFrom WebSphere Portal Administration console. we go to ‘Manage Pages’- > Select ‘Content root’ item from table -> ‘New Page’ button, after entering the new page details and hitting OK we receive following error:\n\nEJPAS0017E: Unable to create PageName\n\nThe error in SystemOut.log shows:\n\n     DefaultTransa E   Message: Could not save object in repository.,\n     Cause: javax.jcr.RepositoryException: RT0002E: Error while calling a function createItems of PLS data manager\n     com.ibm.workplace.wcm.services.repository.RepositoryException:\n     Message: Could not save object in repository., Cause: javax.jcr.RepositoryException: RT0002E: Error while calling a function createItems of PLS data manager\n     ...\n     \n     Caused by: com.ibm.icm.da.DBAccessException:\n     java.sql.SQLFeatureNotSupportedException: DSRA1300E: Feature is not implemented: PreparedStatement.setBinaryStream\n      at com.ibm.icm.da.portable.data.WideTableData.changeItems(WideTableData.java:857)",
+      "scenario": "empty_retrieval",
+      "answerable": true,
+      "source_scope": [
+        "swg21611699.txt"
+      ]
+    },
+    {
+      "request_id": "req-30",
+      "dataset_id": "TRAIN_Q028",
+      "question": "Help with Security Bulletin: Apache Commons FileUpload Vulnerabilities in IBM WebSphere MQ File Transfer Edition component (CVE-2016-1000031)\n\nI need to understand details regarding Security Bulletin: Apache Commons FileUpload Vulnerabilities in IBM WebSphere MQ File Transfer Edition component (CVE-2016-1000031).",
+      "scenario": "empty_retrieval",
+      "answerable": true,
+      "source_scope": [
+        "swg22011689.txt"
+      ]
+    }
+  ]
+}
